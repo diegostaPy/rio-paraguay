@@ -17,9 +17,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Robot
 .nav a:hover{background:rgba(255,255,255,.2);color:#fff}
 .nav a.active{background:#fff;color:#123552;font-weight:600;border-color:#fff}
 .status{margin-left:auto;font-size:12px;color:#dcecff;white-space:nowrap}
-.page-title{background:linear-gradient(135deg,#0f2f4d,#1f4e79 55%,#2e75b6);color:#fff;padding:30px 0 22px}
-.page-title h1{margin:0;font-size:31px;line-height:1.2}
-.page-title p{margin:8px 0 0;opacity:.9}
+.top{background:linear-gradient(135deg,#0f2f4d,#1f4e79 55%,#2e75b6);color:#fff;padding:24px 0 18px}
+.top h1{margin:0;font-size:25px;line-height:1.2}
+.top p{margin:6px 0 0;opacity:.9;font-size:13px}
 .warn{background:var(--warn);border-left:6px solid var(--warnb);padding:12px 16px;margin:18px 0;border-radius:8px}
 .warn strong{color:#8a4b00}
 .content{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px 36px 42px;margin:22px auto;box-shadow:0 8px 30px rgba(24,33,43,.06)}
@@ -35,7 +35,7 @@ tr:nth-child(even) td{background:#fafcff}
 .btn{display:inline-block;background:var(--blue);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;margin:8px 8px 8px 0}
 .btn:hover{background:#173a5a} ul{margin-top:8px} .small{font-size:13px;color:var(--muted)}
 footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
-@media(max-width:760px){.status{margin-left:0;white-space:normal}.content{padding:20px 17px 30px}.cards{grid-template-columns:1fr 1fr}.page-title h1{font-size:25px}}
+@media(max-width:760px){.status{margin-left:0;white-space:normal}.content{padding:20px 17px 30px}.cards{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -51,25 +51,25 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
     <a href="#grupo">Grupo FIUNA/UCA</a>
     <a href="#comite">Comité CECAM-CONACYT</a>
   </nav>
-  <span class="status">Último dato DMH: 2026-12-29</span>
+  <span class="status">Último dato DMH: 2026-12-30</span>
 </div>
-<div class="page-title"><div class="wrap">
+<div class="top"><div class="wrap">
 <h1>FloodCast Paraguay · Reporte preliminar</h1>
 <p>Pronóstico preliminar del nivel del río Paraguay en Asunción y estaciones del tramo inferior · reporte de datos y modelo</p>
 </div></div>
 <main class="wrap">
 <div class="warn"><strong>Modelo preliminar de investigación.</strong> Debe ser validado por la DMH/DINAC y por el grupo de hidrología antes de cualquier uso operativo. No reemplaza avisos oficiales, no es una alerta de inundación y no estima mancha de inundación. Los escenarios de 60 días son hipótesis de lluvia, no un pronóstico probabilístico calificado.</div>
-<div class="warn" style="background:#eef6ff;border-left-color:#1f4e79"><strong>Estado de datos:</strong> Datos observados hasta el 2026-12-29. El registro del 2026-12-30 aún no está publicado por la DMH al momento de esta verificación (2026-12-30 06:52).</div>
+<div class="warn" style="background:#eef6ff;border-left-color:#1f4e79"><strong>Estado de datos:</strong> Datos observados hasta el 2026-12-30 (actualizado).</div>
 <div class="content">
 <p><a class="btn" href="index.html">Abrir dashboard interactivo</a><a class="btn" href="#datos">Ver qué datos se usaron</a></p>
-<p>Emisión de referencia: <strong>2026-12-29</strong>. Último nivel observado en Asunción: <strong>9.29 m</strong>. Contexto ENSO: <strong>El Niño strong (ONI +2.73 °C, 2026-10)</strong> (NOAA ONI). Reporte generado: 2026-12-30 06:52.</p>
+<p>Emisión de referencia: <strong>2026-12-30</strong>. Último nivel observado en Asunción: <strong>9.33 m</strong>. Contexto ENSO: <strong>El Niño strong (ONI +2.73 °C, 2026-10)</strong> (NOAA ONI). Reporte generado: 2026-12-30 07:57.</p>
 
 <h2 id="datos">1. Qué datos se usaron</h2>
 <p>El modelo estima el nivel del río Paraguay (metros) a partir de observaciones diarias y de productos abiertos que se actualizan automáticamente:</p>
 <table>
 <thead><tr><th>Fuente</th><th>Cobertura</th><th>Para qué se usa</th></tr></thead>
 <tbody>
-<tr><td><strong>Niveles DMH/DINAC</strong> (estaciones convencionales, scrape diario)</td><td>1995–2026 diario; Asunción 2023-02-18→2026-12-29; 2026-05-18→2026-12-29 de Villeta/Alberdi/Pilar</td><td>Nivel observado de Asunción y niveles aguas arriba</td></tr>
+<tr><td><strong>Niveles DMH/DINAC</strong> (estaciones convencionales, scrape diario)</td><td>1995–2026 diario; Asunción 2023-02-18→2026-12-30; 2026-05-18→2026-12-30 de Villeta/Alberdi/Pilar; Rosario 2023–2026</td><td>Nivel observado de Asunción y niveles aguas arriba (incluida Rosario)</td></tr>
 <tr><td><strong>Niveles históricos legacy</strong></td><td>1904–2023</td><td>Historia larga para entrenar: 1995–2023</td></tr>
 <tr><td><strong>Open-Meteo Archive</strong> (ERA5/ERA5-Land)</td><td>1994–2026 diario</td><td>Lluvia diaria en 20 puntos de 4 regiones</td></tr>
 <tr><td><strong>Open-Meteo Forecast/Ensemble</strong> (ECMWF IFS, 51 miembros)</td><td>+16 días</td><td>Lluvia de los primeros 14 días y escenarios P10/P50/P90</td></tr>
@@ -85,31 +85,31 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 <h2 id="modelo">2. El modelo en breve</h2>
 <p>Se compararon GRU/LSTM, XGBoost, TiDE, DLinear y NLinear. El <strong>NLinear de Darts</strong> fue el mejor validado y el más simple/rápido, por lo que es el modelo final. Es un mapeo lineal normalizado sobre la última ventana, con covariables exógenas:</p>
 <ul>
-<li><strong>Entrada:</strong> 180 días de historia; niveles de Fuerte Olimpo, Bahía Negra, Vallemi y Concepción; caudal GloFAS de 3 puntos; lluvia diaria de 4 regiones con acumulados de 7/14/30/90/180/365 días; calendario.</li>
+<li><strong>Entrada:</strong> 180 días de historia; niveles de Fuerte Olimpo, Bahía Negra, Vallemi, Concepción y Rosario; caudal GloFAS de 3 puntos; lluvia diaria de 4 regiones con acumulados de 7/14/30/90/180/365 días; calendario.</li>
 <li><strong>Salida:</strong> nivel de Asunción a 14 días (directo). Un segundo modelo multi-salida estima Asunción, Villeta, Alberdi y Pilar.</li>
 <li><strong>Entrenamiento:</strong> 1995–2019; validación 2020–2022; test 2023–2026; escalado <code>StandardScaler</code> ajustado solo con entrenamiento; GPU NVIDIA RTX 3060; Adam lr 1e-3, batch 64, early stopping.</li>
 <li><strong>Extrapolación:</strong> 14 días con NLinear directo; 60 días por bloques de 14 con persistencia de niveles aguas arriba/GloFAS; escenarios de lluvia muy baja→muy alta + IDF; bandas P5–P95 con residuales del backtest largo.</li>
 <li><strong>Multi-salida 7/14/60:</strong> transferencia normalizada usando la forma del NLinear final de Asunción + offset reciente de 30 días por estación, anclada al último nivel observado y con blend de 3 días con riopy-asuncion en Asunción.</li>
 </ul>
 <div class="cards">
-<div class="card"><div class="k">Test RMSE</div><div class="v">0.323 m</div><div class="k">MAE 0.221 m</div></div>
-<div class="card"><div class="k">Test NSE / KGE</div><div class="v">0.960</div><div class="k">KGE 0.947</div></div>
+<div class="card"><div class="k">Test RMSE</div><div class="v">0.327 m</div><div class="k">MAE 0.210 m</div></div>
+<div class="card"><div class="k">Test NSE / KGE</div><div class="v">0.959</div><div class="k">KGE 0.973</div></div>
 <div class="card"><div class="k">Persistencia RMSE</div><div class="v">0.482 m</div><div class="k">referencia simple</div></div>
-<div class="card"><div class="k">Validación RMSE / NSE</div><div class="v">0.308</div><div class="k">NSE 0.898</div></div>
+<div class="card"><div class="k">Validación RMSE / NSE</div><div class="v">0.288</div><div class="k">NSE 0.911</div></div>
 </div>
-<p class="small">Train: RMSE 0.305 m, NSE 0.958. El NLinear se entrenó con 180 días de ventana y salida directa de 14 días; el refit operativo usa todos los datos disponibles hasta 2026-12-29.</p>
+<p class="small">Train: RMSE 0.261 m, NSE 0.969. El NLinear se entrenó con 180 días de ventana y salida directa de 14 días; el refit operativo usa todos los datos disponibles hasta 2026-12-30.</p>
 
 <h2 id="resultados">3. Resultados con datos</h2>
-<p>En el test 2023–2026 el modelo supera a la persistencia: RMSE <strong>0.323 m</strong> vs 0.482 m, NSE <strong>0.960</strong>. A 14 días el RMSE es 0.478 m frente a 0.752 m de persistencia. A 30 días el RMSE es 0.722 m y a 60 días 1.221 m (persistencia 1.682 m). El error crece con el horizonte pero se mantiene por debajo de la persistencia.</p>
+<p>En el test 2023–2026 el modelo supera a la persistencia: RMSE <strong>0.327 m</strong> vs 0.482 m, NSE <strong>0.959</strong>. A 14 días el RMSE es 0.386 m frente a 0.586 m de persistencia. A 30 días el RMSE es 0.638 m y a 60 días 1.159 m (persistencia 1.682 m). El error crece con el horizonte pero se mantiene por debajo de la persistencia.</p>
 <h3>Eventos de subida y bajante</h3>
 <table><thead><tr><th>Evento</th><th>Split</th><th>RMSE (m)</th><th>NSE</th><th>RMSE h=14 (m)</th></tr></thead><tbody>
-<tr><td>Crecida 2015-16 (El Niño)</td><td>walk-forward</td><td>0.355</td><td>0.965</td><td>0.609</td></tr>
-<tr><td>Subida 2018</td><td>walk-forward</td><td>0.239</td><td>0.936</td><td>0.393</td></tr>
-<tr><td>Crecida 2019</td><td>walk-forward</td><td>0.349</td><td>0.854</td><td>0.474</td></tr>
-<tr><td>Bajante histórica 2021</td><td>validación</td><td>0.313</td><td>0.448</td><td>0.396</td></tr>
-<tr><td>Bajante 2024</td><td>test</td><td>0.265</td><td>0.654</td><td>0.327</td></tr>
-<tr><td>Subida 2025</td><td>test</td><td>0.217</td><td>0.975</td><td>0.322</td></tr>
-<tr><td>Crecida extrema 2026 (extra)</td><td>test</td><td>0.555</td><td>0.938</td><td>0.965</td></tr>
+<tr><td>Crecida 2015-16 (El Niño)</td><td>walk-forward</td><td>0.233</td><td>0.985</td><td>0.354</td></tr>
+<tr><td>Subida 2018</td><td>walk-forward</td><td>0.234</td><td>0.938</td><td>0.336</td></tr>
+<tr><td>Crecida 2019</td><td>walk-forward</td><td>0.352</td><td>0.851</td><td>0.538</td></tr>
+<tr><td>Bajante histórica 2021</td><td>validación</td><td>0.240</td><td>0.676</td><td>0.358</td></tr>
+<tr><td>Bajante 2024</td><td>test</td><td>0.219</td><td>0.763</td><td>0.352</td></tr>
+<tr><td>Subida 2025</td><td>test</td><td>0.234</td><td>0.970</td><td>0.414</td></tr>
+<tr><td>Crecida extrema 2026 (extra)</td><td>test</td><td>0.657</td><td>0.913</td><td>1.219</td></tr>
 
 </tbody></table>
 <p>El NSE bajo en bajantes (2021, 2024) se explica porque la varianza del nivel es chica; el RMSE sigue siendo ~0.3 m. En subidas fuertes el sesgo es negativo (~−0.3 m): usar el escenario húmedo/P95 para gestión de riesgo.</p>
@@ -118,17 +118,17 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 
 <h3>Multi-salida (Asunción, Villeta, Alberdi y Pilar)</h3>
 <table><thead><tr><th>Estación</th><th>Con covariables RMSE/NSE (test)</th><th>Solo nivel RMSE/NSE (test)</th><th>Persistencia RMSE</th></tr></thead><tbody>
-<tr><td>Asunción</td><td>0.328 / 0.968</td><td>0.387 / 0.955</td><td>0.452</td></tr>
-<tr><td>Villeta</td><td>0.363 / 0.963</td><td>0.387 / 0.958</td><td>0.460</td></tr>
-<tr><td>Alberdi</td><td>0.387 / 0.968</td><td>0.367 / 0.971</td><td>0.543</td></tr>
-<tr><td>Pilar</td><td>0.351 / 0.968</td><td>0.340 / 0.970</td><td>0.473</td></tr>
+<tr><td>Asunción</td><td>0.354 / 0.962</td><td>0.387 / 0.955</td><td>0.452</td></tr>
+<tr><td>Villeta</td><td>0.508 / 0.928</td><td>0.387 / 0.958</td><td>0.460</td></tr>
+<tr><td>Alberdi</td><td>0.359 / 0.972</td><td>0.367 / 0.971</td><td>0.543</td></tr>
+<tr><td>Pilar</td><td>0.311 / 0.975</td><td>0.340 / 0.970</td><td>0.473</td></tr>
 
 </tbody></table>
 <p>Promedios de las 4 estaciones en train/validation/test:</p>
 <table><thead><tr><th>Modelo</th><th>Split</th><th>RMSE (m)</th><th>NSE</th><th>RMSE h=14 (m)</th><th>NSE h=14</th></tr></thead><tbody>
-<tr><td>con covariables</td><td>test</td><td>0.357</td><td>0.967</td><td>0.585</td><td>0.909</td></tr>
-<tr><td>con covariables</td><td>train</td><td>0.314</td><td>0.959</td><td>0.482</td><td>0.902</td></tr>
-<tr><td>con covariables</td><td>validation</td><td>0.320</td><td>0.948</td><td>0.497</td><td>0.872</td></tr>
+<tr><td>con covariables</td><td>test</td><td>0.383</td><td>0.959</td><td>0.569</td><td>0.911</td></tr>
+<tr><td>con covariables</td><td>train</td><td>0.355</td><td>0.946</td><td>0.494</td><td>0.897</td></tr>
+<tr><td>con covariables</td><td>validation</td><td>0.337</td><td>0.941</td><td>0.459</td><td>0.890</td></tr>
 <tr><td>solo nivel</td><td>test</td><td>0.370</td><td>0.964</td><td>0.601</td><td>0.904</td></tr>
 <tr><td>solo nivel</td><td>train</td><td>0.300</td><td>0.962</td><td>0.462</td><td>0.910</td></tr>
 <tr><td>solo nivel</td><td>validation</td><td>0.255</td><td>0.967</td><td>0.415</td><td>0.911</td></tr>
@@ -139,23 +139,23 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 <h2 id="escenarios">4. Escenarios de lluvia y extrapolación</h2>
 <p>Primeros 14 días: ensamble de alta resolución Open-Meteo/ECMWF. Días 15–60: SEAS5 + multiplicadores de escenario. Los mm son el acumulado medio simulado de las 4 regiones. Los escenarios IDF 2 y 10 años inyectan una tormenta de diseño de 3 días en los días 20–22.</p>
 <table><thead><tr><th>Escenario</th><th>Lluvia 1–14 d (mm)</th><th>Lluvia 60 d (mm)</th><th>Pico nivel (m)</th><th>Fecha pico</th><th>Día 60 (m)</th></tr></thead><tbody>
-<tr><td><strong>muy_baja</strong></td><td>69</td><td>285</td><td>9.30</td><td>2026-12-30</td><td>7.61</td></tr>
-<tr><td><strong>baja</strong></td><td>98</td><td>381</td><td>9.34</td><td>2027-01-10</td><td>8.01</td></tr>
-<tr><td><strong>media</strong></td><td>124</td><td>456</td><td>9.58</td><td>2027-01-19</td><td>8.32</td></tr>
-<tr><td><strong>alta</strong></td><td>192</td><td>607</td><td>10.28</td><td>2027-01-19</td><td>8.79</td></tr>
-<tr><td><strong>muy_alta</strong></td><td>240</td><td>738</td><td>10.80</td><td>2027-01-19</td><td>9.28</td></tr>
-<tr><td><strong>idf_2a</strong></td><td>124</td><td>534</td><td>10.05</td><td>2027-01-22</td><td>8.29</td></tr>
-<tr><td><strong>idf_10a</strong></td><td>124</td><td>560</td><td>10.24</td><td>2027-01-22</td><td>8.27</td></tr>
+<tr><td><strong>muy_baja</strong></td><td>64</td><td>281</td><td>9.46</td><td>2027-01-16</td><td>8.68</td></tr>
+<tr><td><strong>baja</strong></td><td>92</td><td>375</td><td>9.70</td><td>2027-01-16</td><td>9.27</td></tr>
+<tr><td><strong>media</strong></td><td>118</td><td>451</td><td>10.07</td><td>2027-02-17</td><td>9.74</td></tr>
+<tr><td><strong>alta</strong></td><td>175</td><td>591</td><td>10.88</td><td>2027-02-17</td><td>10.56</td></tr>
+<tr><td><strong>muy_alta</strong></td><td>218</td><td>717</td><td>11.67</td><td>2027-02-17</td><td>11.34</td></tr>
+<tr><td><strong>idf_2a</strong></td><td>118</td><td>529</td><td>10.56</td><td>2027-02-17</td><td>10.21</td></tr>
+<tr><td><strong>idf_10a</strong></td><td>118</td><td>554</td><td>10.73</td><td>2027-02-17</td><td>10.36</td></tr>
 
 </tbody></table>
-<p><strong>Bandas predictivas Asunción:</strong> Día 14: P5–P95 8.63–10.54 m · Día 30: 7.63–10.69 m · Día 60: 6.24–10.29 m. La incertidumbre crece con el horizonte porque combina 5 clases de lluvia con pesos 0.10/0.20/0.40/0.20/0.10 y residuales empíricos del backtest largo.</p>
+<p><strong>Bandas predictivas Asunción:</strong> Día 14: P5–P95 9.11–10.73 m · Día 30: 7.84–10.73 m · Día 60: 7.31–11.61 m. La incertidumbre crece con el horizonte porque combina 5 clases de lluvia con pesos 0.10/0.20/0.40/0.20/0.10 y residuales empíricos del backtest largo.</p>
 <img src="assets/img/pronostico_asuncion_60d_escenarios.png" alt="Asunción a 60 días: escenarios de lluvia y bandas">
 <img src="assets/img/pronostico_asuncion_14d.png" alt="Asunción a 14 días">
-<p>La referencia pública GR4J <a href="https://bpereirapy.github.io/riopy-asuncion/index.html" target="_blank" rel="noopener">riopy-asuncion</a> proyecta un pico de 9.35 m el 2027-01-02; nuestro escenario medio a 60 días proyecta 9.58 m el 2027-01-19. En los 14 días solapados el MAE es 0.23 m y el RMSE 0.26 m.</p>
+<p>La referencia pública GR4J <a href="https://bpereirapy.github.io/riopy-asuncion/index.html" target="_blank" rel="noopener">riopy-asuncion</a> proyecta un pico de 9.35 m el 2027-01-02; nuestro escenario medio a 60 días proyecta 10.07 m el 2027-02-17. En los 14 días solapados el MAE es 0.27 m y el RMSE 0.40 m.</p>
 <img src="assets/img/multioutput_scenarios_60d.png" alt="Multi-salida a 60 días">
 <p>Descargas: <a href="assets/data/pronostico_asuncion_14d.csv">Asunción 14 días CSV</a> · <a href="assets/data/pronostico_asuncion_60d_escenarios.csv">Asunción 60 días CSV</a> · <a href="assets/data/pronostico_4estaciones_7d.csv">multi 7 d CSV</a> · <a href="assets/data/pronostico_4estaciones_14d.csv">multi 14 d CSV</a> · <a href="assets/data/pronostico_4estaciones_60d.csv">multi 60 d CSV</a>.</p>
 
-<h2 id="papers">5. Papers base line colaboracion con la Facultad Politécnica Dr. Diego Pinto y Dr. Max Pasten</h2>
+<h2 id="papers">5. Papers base line — colaboración con la Facultad Politécnica, Dr. Diego Pinto y Dr. Max Pasten</h2>
 <ol>
 <li><a href="https://ieeexplore.ieee.org/abstract/document/10409420" target="_blank" rel="noopener"><em>Comparative Analysis of Statistical and Recurrent Neural Network Models for Short-Term River Level Forecasting in the Paraguay River</em></a> — IEEE Xplore (referencia de modelos estadísticos y RNN para el río Paraguay).</li>
 <li><a href="https://ieeexplore.ieee.org/abstract/document/11420517" target="_blank" rel="noopener"><em>GRU-Based Prediction of Paraguay River Levels using Hydro-meteorological Co-variates and Periodic Retraining</em></a> — IEEE Xplore (referencia GRU con covariables hidrometeorológicas y reentrenamiento periódico; reporta NSE 0.9455 y RMSE 0.5084 m en 2013–2022 con horizonte de 28 días).</li>
@@ -173,9 +173,8 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 </ul>
 <p class="small">Estos trabajos se centran en el arroyo urbano Mburicaó y escalas de minutos; nuestro modelo aborda el río Paraguay y escalas diarias. Son líneas complementarias y motivan la validación local con datos de FIUNA/UCA.</p>
 
-
 <h2 id="comite">7. Comité CECAM-CONACYT y coordinación interinstitucional</h2>
-<p>El 28 de diciembre de 2026 se realizó una reunión interinstitucional CECAM-CONACYT para conocer las necesidades de los equipos que trabajan en la emergencia climática e identificar aportes de la comunidad científica y académica. El encuentro fue organizado en torno a cuatro ejes: salud, economía, protección social e infraestructura. También participaron por el CONACYT representantes como Benjamin Baran, junto con autoridades e investigadores de distintas instituciones.</p>
+<p>El 28 de diciembre de 2026 se realizó una reunión interinstitucional CECAM-CONACYT para conocer las necesidades de los equipos que trabajan en la emergencia climática e identificar aportes de la comunidad científica y académica. El encuentro se organizó en torno a cuatro ejes: salud, economía, protección social e infraestructura. También participó por el CONACYT Benjamin Baran, junto con autoridades e investigadores de distintas instituciones.</p>
 <p>Participantes destacados: Antonieta Rojas de Arias, Christian Schaerer, Andrés Wehrle, Max Pasten, Guillermo Sequera, Julio Torales, Alexandra Vuyk, Liz Barrios, Ana Rojas Viñales, Verónica Serafini, Angelina Trinidad, Patricia Cristaldo, Federico Vargas, Diego Stalder, Marcelo Kublik y Carla Linares.</p>
 <p>La coordinación busca fortalecer la prevención y respuesta con protocolos, integración de información territorial y comunicación con la sociedad. Las prioridades incluyen saneamiento en refugios, gestión de residuos, acceso a alimentos, protección de derechos y monitoreo hidroclimático. El resumen completo de la reunión está disponible en <a href="https://www.instagram.com/p/DhgOiIZssTx/" target="_blank" rel="noopener">Instagram CECAM-CONACYT</a>.</p>
 

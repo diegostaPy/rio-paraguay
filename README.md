@@ -4,6 +4,8 @@ FloodCast Paraguay es un dashboard interactivo desarrollado para apoyar la compr
 
 El proyecto se creó en el contexto de la emergencia climática y las necesidades de articulación entre la comunidad científica, las instituciones públicas y las organizaciones sociales. Su objetivo es aportar información técnica para anticipar escenarios, fortalecer la prevención y facilitar el diálogo interdisciplinario, sin sustituir los avisos oficiales ni las competencias de los organismos responsables.
 
+**Sitio publicado:** [diegostapy.github.io/rio-paraguay](https://diegostapy.github.io/rio-paraguay/) · **Repositorio:** [github.com/diegostaPy/rio-paraguay](https://github.com/diegostaPy/rio-paraguay)
+
 ## Dashboard
 
 - Sitio principal: [`index.html`](index.html), que integra el dashboard en una interfaz con navegación uniforme.
@@ -14,11 +16,31 @@ El proyecto se creó en el contexto de la emergencia climática y las necesidade
 - Modelo final: NLinear de Darts con datos observados, pronósticos y escenarios hidrometeorológicos.
 - Visualizaciones: niveles observados, bandas predictivas P5-P95 y P25-P75, escenarios de lluvia y eventos de prueba.
 
+## Modelo y datos
+
+- Modelo final: **NLinear de Darts** con variables observadas, pronósticos hidrometeorológicos y escenarios de lluvia.
+- Pronóstico directo de Asunción a **14 días**, modelo multi-salida para Asunción, Villeta, Alberdi y Pilar, y extrapolación experimental a **60 días** con bandas P5–P95 y P25–P75.
+- Entradas: niveles DMH/DINAC (incluida la estación **Rosario** aguas arriba), lluvia Open-Meteo Archive/Forecast/Ensemble/Seasonal, caudal GloFAS y contexto ENSO (ONI).
+- Evaluación con ventanas de entrenamiento, validación y test fuera de muestra; comparación con persistencia y climatología. Los resultados detallados están en [report.html](report.html).
+
 ## Incertidumbre y uso responsable
 
 Las predicciones tienen incertidumbre. Las bandas sombreadas representan una estimación de dispersión del pronóstico, mientras que los escenarios de lluvia son hipótesis de alta, media o baja precipitación y no constituyen pronósticos probabilísticos calibrados. La incertidumbre aumenta con el horizonte, especialmente a 60 días.
 
 El modelo es preliminar y experimental. Debe ser validado por los grupos técnicos antes de cualquier uso operativo. No reemplaza avisos oficiales, no constituye una alerta de inundación y no estima la superficie o la mancha de inundación.
+
+## Papers y referencias
+
+- [Comparative Analysis of Statistical and Recurrent Neural Network Models for Short-Term River Level Forecasting in the Paraguay River](https://ieeexplore.ieee.org/abstract/document/10409420) — IEEE Xplore, modelos estadísticos y RNN para el río Paraguay.
+- [GRU-Based Prediction of Paraguay River Levels using Hydro-meteorological Co-variates and Periodic Retraining](https://ieeexplore.ieee.org/abstract/document/11420517) — IEEE Xplore, GRU con covariables y reentrenamiento periódico.
+- [Modelos de Aprendizaje Automático para Predicción de Nivel de Agua en Arroyos Urbanos Rápidos: Caso del Mburicaó, Asunción, Paraguay](https://doi.org/10.1109/CLEI67442.2025.11420547) — CLEI 2025, grupo FIUNA/UCA.
+
+## Sitios de trabajo
+
+- [Sitio publicado en GitHub Pages](https://diegostapy.github.io/rio-paraguay/) y [repositorio en GitHub](https://github.com/diegostaPy/rio-paraguay).
+- [Proyecto Monitoreo Urbano Mburicaó (FIUNA/UCA)](https://mburicaocastai.github.io/v1/es/acerca-de/) y [publicaciones del grupo](https://mburicaocastai.github.io/v1/es/publicaciones/).
+- [riopy-asuncion](https://bpereirapy.github.io/riopy-asuncion/index.html): referencia GR4J usada para comparar la extrapolación de corto plazo.
+- [Resumen de la reunión CECAM-CONACYT](https://www.instagram.com/p/DhgOiIZssTx/).
 
 ## Contexto interinstitucional
 
@@ -42,3 +64,7 @@ Los participantes incluyeron a Antonieta Rojas de Arias, Christian Schaerer, And
 
 El trabajo busca fortalecer la articulación interdisciplinaria y la conformación de grupos de salud, economía, protección social e infraestructura. Las próximas acciones incluyen protocolos, identificación de capacidades, integración de información y comunicación territorial a la población.
 
+## Publicación y actualización
+
+El sitio se publica con GitHub Pages desde la rama main (raíz del repositorio). index.html integra el dashboard y 
+eport.html el reporte técnico. El contenido se regenera con el pipeline del proyecto: se actualizan pronósticos, figuras y el dashboard, y las imágenes nuevas o modificadas se copian a ssets/img.
