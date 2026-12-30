@@ -168,7 +168,6 @@
       "idf_10a": "media + tormenta de diseño IDF 10 años (3 días) inyectada en días 20-22"
     },
     "oni": {
-      "source": "https://psl.noaa.gov/data/correlation/oni.data",
       "updated_at": "2026-12-29T22:00:20",
       "latest_valid": {
         "year": 2026,

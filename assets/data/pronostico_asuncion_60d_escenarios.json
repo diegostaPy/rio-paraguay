@@ -1,6 +1,6 @@
 {
   "issued": "2026-12-29",
-  "generated_at": "2026-12-30T06:07:41",
+  "generated_at": "2026-12-30T06:52:02",
   "model": "nlinear_asuncion_h14",
   "horizon_days": 60,
   "last_observed": {
@@ -227,7 +227,6 @@
       "idf_10a": "media + tormenta de diseño IDF 10 años (3 días) inyectada en días 20-22"
     },
     "oni": {
-      "source": "https://psl.noaa.gov/data/correlation/oni.data",
       "updated_at": "2026-12-29T22:00:20",
       "latest_valid": {
         "year": 2026,
@@ -495,7 +494,7 @@
         }
       }
     },
-    "residual_quantiles_file": "H:\\modelopredictivoinundaciones\\reports\\long_residual_quantiles.csv"
+    "residual_quantiles_file": "long_residual_quantiles.csv"
   },
   "predictive_bands": {
     "method": "mezcla de 5 clases de lluvia (muy_baja..muy_alta, pesos 0.10/0.20/0.40/0.20/0.10) + residuales empíricos por horizonte del backtest largo",

@@ -1,6 +1,6 @@
 # FloodCast Paraguay — sitio GitHub Pages
 
-Sitio estático (sin Jekyll) con el reporte (`index.html`) y el dashboard interactivo autocontenido (`dashboard.html`).
+Sitio estático (sin Jekyll): `index.html` carga primero el dashboard interactivo (`dashboard.html`) con botones superiores; el reporte está en `report.html`.
 
 ## Publicar
 
@@ -13,6 +13,6 @@ git push -u origin main
 ```
 
 3. En GitHub: Settings → Pages → Deploy from a branch → `main` / `(root)` → Save.
-4. La página queda en `https://<usuario>.github.io/floodcast-paraguay/` y el dashboard en `https://<usuario>.github.io/floodcast-paraguay/dashboard.html`.
+4. La página queda en `https://<usuario>.github.io/floodcast-paraguay/`, el dashboard en `https://<usuario>.github.io/floodcast-paraguay/dashboard.html` y el reporte en `https://<usuario>.github.io/floodcast-paraguay/report.html`.
 
 > Modelo preliminar de investigación; debe ser validado antes de cualquier uso operativo. No reemplaza avisos oficiales de la DMH/DINAC.
