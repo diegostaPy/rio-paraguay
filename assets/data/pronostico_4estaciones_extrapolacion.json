@@ -1,0 +1,489 @@
+{
+  "issued": "2026-12-29",
+  "model": "nlinear_multi_4estaciones_h14",
+  "horizons": [
+    7,
+    14,
+    60
+  ],
+  "rainfall_scenarios": {
+    "issue_date": "2026-12-29",
+    "horizon_days": 60,
+    "scenarios": {
+      "muy_baja": {
+        "definition": "lluvia muy baja: 1-14 = P10 (seco) × 0.70; días 15-60 = 0.65 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 278.21,
+          "chaco": 279.8,
+          "oriental": 282.58,
+          "asuncion": 298.13
+        },
+        "days_1_14_mm": {
+          "pantanal": 55.32,
+          "chaco": 97.0,
+          "oriental": 60.69,
+          "asuncion": 61.81
+        },
+        "days_15_60_mm": {
+          "pantanal": 222.89,
+          "chaco": 182.8,
+          "oriental": 221.89,
+          "asuncion": 236.32
+        }
+      },
+      "baja": {
+        "definition": "lluvia baja: 1-14 = P10 (seco); días 15-60 = 0.85 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 370.5,
+          "chaco": 377.62,
+          "oriental": 376.87,
+          "asuncion": 397.33
+        },
+        "days_1_14_mm": {
+          "pantanal": 79.03,
+          "chaco": 138.58,
+          "oriental": 86.7,
+          "asuncion": 88.3
+        },
+        "days_15_60_mm": {
+          "pantanal": 291.47,
+          "chaco": 239.05,
+          "oriental": 290.17,
+          "asuncion": 309.03
+        }
+      },
+      "media": {
+        "definition": "lluvia media (pesimista base): 1-14 = determinístico; días 15-60 = 1.00 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 444.92,
+          "chaco": 456.78,
+          "oriental": 449.69,
+          "asuncion": 473.76
+        },
+        "days_1_14_mm": {
+          "pantanal": 102.02,
+          "chaco": 175.55,
+          "oriental": 108.31,
+          "asuncion": 110.2
+        },
+        "days_15_60_mm": {
+          "pantanal": 342.9,
+          "chaco": 281.23,
+          "oriental": 341.37,
+          "asuncion": 363.56
+        }
+      },
+      "alta": {
+        "definition": "lluvia alta: 1-14 = P90 (húmedo); días 15-60 = 1.25 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 575.39,
+          "chaco": 591.66,
+          "oriental": 606.86,
+          "asuncion": 655.45
+        },
+        "days_1_14_mm": {
+          "pantanal": 146.77,
+          "chaco": 240.12,
+          "oriental": 180.14,
+          "asuncion": 201.0
+        },
+        "days_15_60_mm": {
+          "pantanal": 428.63,
+          "chaco": 351.54,
+          "oriental": 426.72,
+          "asuncion": 454.45
+        }
+      },
+      "muy_alta": {
+        "definition": "lluvia muy alta: 1-14 = P90 × 1.25; días 15-60 = 1.50 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 697.81,
+          "chaco": 722.0,
+          "oriental": 737.24,
+          "asuncion": 796.59
+        },
+        "days_1_14_mm": {
+          "pantanal": 183.46,
+          "chaco": 300.16,
+          "oriental": 225.18,
+          "asuncion": 251.25
+        },
+        "days_15_60_mm": {
+          "pantanal": 514.35,
+          "chaco": 421.85,
+          "oriental": 512.06,
+          "asuncion": 545.34
+        }
+      },
+      "idf_2a": {
+        "definition": "media + tormenta de diseño IDF 2 años (3 días) inyectada en días 20-22",
+        "total_60d_mm": {
+          "pantanal": 507.53,
+          "chaco": 523.83,
+          "oriental": 528.93,
+          "asuncion": 575.4
+        },
+        "days_1_14_mm": {
+          "pantanal": 102.02,
+          "chaco": 175.55,
+          "oriental": 108.31,
+          "asuncion": 110.2
+        },
+        "days_15_60_mm": {
+          "pantanal": 405.51,
+          "chaco": 348.28,
+          "oriental": 420.61,
+          "asuncion": 465.2
+        }
+      },
+      "idf_10a": {
+        "definition": "media + tormenta de diseño IDF 10 años (3 días) inyectada en días 20-22",
+        "total_60d_mm": {
+          "pantanal": 522.52,
+          "chaco": 544.82,
+          "oriental": 552.69,
+          "asuncion": 618.01
+        },
+        "days_1_14_mm": {
+          "pantanal": 102.02,
+          "chaco": 175.55,
+          "oriental": 108.31,
+          "asuncion": 110.2
+        },
+        "days_15_60_mm": {
+          "pantanal": 420.5,
+          "chaco": 369.27,
+          "oriental": 444.37,
+          "asuncion": 507.81
+        }
+      }
+    },
+    "definitions": {
+      "muy_baja": "lluvia muy baja: 1-14 = P10 (seco) × 0.70; días 15-60 = 0.65 × SEAS5",
+      "baja": "lluvia baja: 1-14 = P10 (seco); días 15-60 = 0.85 × SEAS5",
+      "media": "lluvia media (pesimista base): 1-14 = determinístico; días 15-60 = 1.00 × SEAS5",
+      "alta": "lluvia alta: 1-14 = P90 (húmedo); días 15-60 = 1.25 × SEAS5",
+      "muy_alta": "lluvia muy alta: 1-14 = P90 × 1.25; días 15-60 = 1.50 × SEAS5",
+      "idf_2a": "media + tormenta de diseño IDF 2 años (3 días) inyectada en días 20-22",
+      "idf_10a": "media + tormenta de diseño IDF 10 años (3 días) inyectada en días 20-22"
+    },
+    "oni": {
+      "source": "https://psl.noaa.gov/data/correlation/oni.data",
+      "updated_at": "2026-12-29T22:00:20",
+      "latest_valid": {
+        "year": 2026,
+        "month": 10,
+        "oni_c": 2.73
+      },
+      "phase": "El Niño",
+      "strength": "strong",
+      "last_12_valid_months": [
+        {
+          "year": 2025,
+          "month": 11,
+          "oni": -0.61
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "oni": -0.6
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "oni": -0.39
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "oni": -0.21
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "oni": 0.11
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "oni": 0.46
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "oni": 0.95
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "oni": 1.39
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "oni": 1.8
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "oni": 2.16
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "oni": 2.51
+        },
+        {
+          "year": 2026,
+          "month": 10,
+          "oni": 2.73
+        }
+      ],
+      "el_nino_years_1995_2025": [
+        1953,
+        1957,
+        1958,
+        1963,
+        1965,
+        1969,
+        1972,
+        1977,
+        1982,
+        1987,
+        1991,
+        1992,
+        1997,
+        2002,
+        2015,
+        2019,
+        2023
+      ]
+    },
+    "seasonal_api": "ECMWF SEAS5 51 miembros vía Open-Meteo Seasonal API",
+    "seasonal_60d_cumulative_mm": {
+      "pantanal": {
+        "0.1": 354.4466666666667,
+        "0.25": 395.4000000000001,
+        "0.5": 445.06666666666666,
+        "0.75": 512.5266666666666,
+        "0.9": 531.1533333333333
+      },
+      "chaco": {
+        "0.1": 346.455,
+        "0.25": 394.40125,
+        "0.5": 436.71000000000004,
+        "0.75": 469.76,
+        "0.9": 510.9125
+      },
+      "oriental": {
+        "0.1": 355.1185714285715,
+        "0.25": 387.71285714285716,
+        "0.5": 442.1042857142857,
+        "0.75": 537.4435714285714,
+        "0.9": 581.3957142857141
+      },
+      "asuncion": {
+        "0.1": 321.76,
+        "0.25": 369.28999999999996,
+        "0.5": 454.0233333333333,
+        "0.75": 576.7933333333333,
+        "0.9": 788.3799999999998
+      }
+    },
+    "idf_3day_return_levels_mm": {
+      "pantanal_2a": 62.61,
+      "pantanal_10a": 77.6,
+      "chaco_2a": 67.05,
+      "chaco_10a": 88.04,
+      "oriental_2a": 79.24,
+      "oriental_10a": 103.0,
+      "asuncion_2a": 101.64,
+      "asuncion_10a": 144.25
+    },
+    "first_14_days_source": "Open-Meteo forecast/ensemble (ECMWF IFS 0.25)",
+    "days_15_60_source": "Open-Meteo Seasonal API (ECMWF SEAS5) + multiplicadores de escenario"
+  },
+  "band_method": "transferencia normalizada: forma del NLinear mono-salida final de Asunción + offset reciente de 30 días por estación; anclaje al último nivel observado y blend 3d riopy; bandas P5–P95 del mono-salida trasladadas",
+  "forecasts": {
+    "asuncion_7d": {
+      "media_peak_m": 9.30356869953362,
+      "media_peak_date": "2026-12-30",
+      "final_p05_m": 8.62320967419144,
+      "final_p95_m": 9.720326459871607,
+      "scenario_final_m": {
+        "muy_baja": 8.988810870216962,
+        "baja": 9.097474897344789,
+        "media": 9.192171303090756,
+        "alta": 9.446586375483275,
+        "muy_alta": 9.624417600957749,
+        "idf_2a": 9.192171303090756,
+        "idf_10a": 9.192171303090756
+      }
+    },
+    "villeta_7d": {
+      "media_peak_m": 9.26963365234121,
+      "media_peak_date": "2026-12-30",
+      "final_p05_m": 8.60320967419144,
+      "final_p95_m": 9.700326459871608,
+      "scenario_final_m": {
+        "muy_baja": 8.968810870216963,
+        "baja": 9.07747489734479,
+        "media": 9.172171303090757,
+        "alta": 9.426586375483275,
+        "muy_alta": 9.604417600957749,
+        "idf_2a": 9.172171303090757,
+        "idf_10a": 9.172171303090757
+      }
+    },
+    "alberdi_7d": {
+      "media_peak_m": 10.67963365234121,
+      "media_peak_date": "2026-12-30",
+      "final_p05_m": 10.01320967419144,
+      "final_p95_m": 11.110326459871608,
+      "scenario_final_m": {
+        "muy_baja": 10.378810870216963,
+        "baja": 10.48747489734479,
+        "media": 10.582171303090757,
+        "alta": 10.836586375483275,
+        "muy_alta": 11.01441760095775,
+        "idf_2a": 10.582171303090757,
+        "idf_10a": 10.582171303090757
+      }
+    },
+    "pilar_7d": {
+      "media_peak_m": 9.60963365234121,
+      "media_peak_date": "2026-12-30",
+      "final_p05_m": 8.94320967419144,
+      "final_p95_m": 10.040326459871608,
+      "scenario_final_m": {
+        "muy_baja": 9.308810870216963,
+        "baja": 9.417474897344789,
+        "media": 9.512171303090756,
+        "alta": 9.766586375483275,
+        "muy_alta": 9.944417600957749,
+        "idf_2a": 9.512171303090756,
+        "idf_10a": 9.512171303090756
+      }
+    },
+    "asuncion_14d": {
+      "media_peak_m": 9.589868226473161,
+      "media_peak_date": "2027-01-10",
+      "final_p05_m": 8.619606510233934,
+      "final_p95_m": 10.523392462918801,
+      "scenario_final_m": {
+        "muy_baja": 9.011193283527406,
+        "baja": 9.248835494365188,
+        "media": 9.458188312052677,
+        "alta": 9.994454525176613,
+        "muy_alta": 10.378894458577621,
+        "idf_2a": 9.458188312052677,
+        "idf_10a": 9.458188312052677
+      }
+    },
+    "villeta_14d": {
+      "media_peak_m": 9.569868226473162,
+      "media_peak_date": "2027-01-10",
+      "final_p05_m": 8.599606510233935,
+      "final_p95_m": 10.503392462918802,
+      "scenario_final_m": {
+        "muy_baja": 8.991193283527407,
+        "baja": 9.228835494365189,
+        "media": 9.438188312052677,
+        "alta": 9.974454525176613,
+        "muy_alta": 10.358894458577621,
+        "idf_2a": 9.438188312052677,
+        "idf_10a": 9.438188312052677
+      }
+    },
+    "alberdi_14d": {
+      "media_peak_m": 10.979868226473162,
+      "media_peak_date": "2027-01-10",
+      "final_p05_m": 10.009606510233935,
+      "final_p95_m": 11.913392462918802,
+      "scenario_final_m": {
+        "muy_baja": 10.401193283527407,
+        "baja": 10.638835494365189,
+        "media": 10.848188312052677,
+        "alta": 11.384454525176613,
+        "muy_alta": 11.768894458577622,
+        "idf_2a": 10.848188312052677,
+        "idf_10a": 10.848188312052677
+      }
+    },
+    "pilar_14d": {
+      "media_peak_m": 9.909868226473161,
+      "media_peak_date": "2027-01-10",
+      "final_p05_m": 8.939606510233935,
+      "final_p95_m": 10.843392462918802,
+      "scenario_final_m": {
+        "muy_baja": 9.331193283527407,
+        "baja": 9.568835494365189,
+        "media": 9.778188312052677,
+        "alta": 10.314454525176613,
+        "muy_alta": 10.698894458577621,
+        "idf_2a": 9.778188312052677,
+        "idf_10a": 9.778188312052677
+      }
+    },
+    "asuncion_60d": {
+      "media_peak_m": 9.623987660594048,
+      "media_peak_date": "2027-01-19",
+      "final_p05_m": 6.221839615589772,
+      "final_p95_m": 10.271857124978926,
+      "scenario_final_m": {
+        "muy_baja": 7.591542868565476,
+        "baja": 7.999266221959836,
+        "media": 8.305304769375843,
+        "alta": 8.77106123915572,
+        "muy_alta": 9.26845223550231,
+        "idf_2a": 8.275673347851535,
+        "idf_10a": 8.253773602840928
+      }
+    },
+    "villeta_60d": {
+      "media_peak_m": 9.603987660594049,
+      "media_peak_date": "2027-01-19",
+      "final_p05_m": 6.201839615589772,
+      "final_p95_m": 10.251857124978926,
+      "scenario_final_m": {
+        "muy_baja": 7.5715428685654755,
+        "baja": 7.979266221959836,
+        "media": 8.285304769375843,
+        "alta": 8.751061239155721,
+        "muy_alta": 9.24845223550231,
+        "idf_2a": 8.255673347851536,
+        "idf_10a": 8.233773602840929
+      }
+    },
+    "alberdi_60d": {
+      "media_peak_m": 11.013987660594049,
+      "media_peak_date": "2027-01-19",
+      "final_p05_m": 7.611839615589773,
+      "final_p95_m": 11.661857124978926,
+      "scenario_final_m": {
+        "muy_baja": 8.981542868565477,
+        "baja": 9.389266221959836,
+        "media": 9.695304769375843,
+        "alta": 10.161061239155721,
+        "muy_alta": 10.65845223550231,
+        "idf_2a": 9.665673347851536,
+        "idf_10a": 9.643773602840929
+      }
+    },
+    "pilar_60d": {
+      "media_peak_m": 9.943987660594049,
+      "media_peak_date": "2027-01-19",
+      "final_p05_m": 6.5418396155897724,
+      "final_p95_m": 10.591857124978926,
+      "scenario_final_m": {
+        "muy_baja": 7.911542868565476,
+        "baja": 8.319266221959836,
+        "media": 8.625304769375843,
+        "alta": 9.09106123915572,
+        "muy_alta": 9.58845223550231,
+        "idf_2a": 8.595673347851536,
+        "idf_10a": 8.573773602840928
+      }
+    }
+  }
+}

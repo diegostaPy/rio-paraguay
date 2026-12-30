@@ -1,0 +1,41 @@
+{
+  "model": "nlinear_single",
+  "target": "nivel_asuncion",
+  "horizon": 14,
+  "input_window": 180,
+  "train": {
+    "n": 4270,
+    "rmse_m": 0.3048079609600303,
+    "mae_m": 0.21990778318643608,
+    "mape_pct": 8.55095202742842,
+    "nse": 0.9575108429383762,
+    "kge": 0.9713988245599072,
+    "bias_m": -0.0019430510567404172,
+    "max_abs_error_m": 2.4172901870568575,
+    "n_origins": 305,
+    "stride_days": 30
+  },
+  "validation": {
+    "n": 5124,
+    "rmse_m": 0.3076826747173804,
+    "mae_m": 0.22544879839348447,
+    "mape_pct": 40.09323252587084,
+    "nse": 0.8981293182546695,
+    "kge": 0.8999462993339044,
+    "bias_m": -0.04433338173522559,
+    "max_abs_error_m": 1.701711404447363,
+    "stride_days": 3
+  },
+  "test": {
+    "n": 6748,
+    "rmse_m": 0.3229193799410644,
+    "mae_m": 0.2205907437320065,
+    "mape_pct": 34.16714285786981,
+    "nse": 0.9600184985441332,
+    "kge": 0.9468331174221966,
+    "bias_m": -0.049640254332876915,
+    "max_abs_error_m": 2.401312829815658,
+    "stride_days": 3
+  },
+  "note": "train evaluado con orígenes cada 30 días; validation/test con la evaluación oficial cada 3 días"
+}

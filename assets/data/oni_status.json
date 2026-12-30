@@ -1,0 +1,92 @@
+{
+  "source": "https://psl.noaa.gov/data/correlation/oni.data",
+  "updated_at": "2026-12-29T22:00:20",
+  "latest_valid": {
+    "year": 2026,
+    "month": 10,
+    "oni_c": 2.73
+  },
+  "phase": "El Niño",
+  "strength": "strong",
+  "last_12_valid_months": [
+    {
+      "year": 2025,
+      "month": 11,
+      "oni": -0.61
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "oni": -0.6
+    },
+    {
+      "year": 2026,
+      "month": 1,
+      "oni": -0.39
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "oni": -0.21
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "oni": 0.11
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "oni": 0.46
+    },
+    {
+      "year": 2026,
+      "month": 5,
+      "oni": 0.95
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "oni": 1.39
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "oni": 1.8
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "oni": 2.16
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "oni": 2.51
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "oni": 2.73
+    }
+  ],
+  "el_nino_years_1995_2025": [
+    1953,
+    1957,
+    1958,
+    1963,
+    1965,
+    1969,
+    1972,
+    1977,
+    1982,
+    1987,
+    1991,
+    1992,
+    1997,
+    2002,
+    2015,
+    2019,
+    2023
+  ]
+}

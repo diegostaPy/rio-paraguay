@@ -1,0 +1,525 @@
+{
+  "issued": "2026-12-29",
+  "generated_at": "2026-12-30T06:07:41",
+  "model": "nlinear_asuncion_h14",
+  "horizon_days": 60,
+  "last_observed": {
+    "date": "2026-12-29",
+    "nivel_m": 9.29
+  },
+  "scenarios": {
+    "muy_baja": {
+      "peak_m": 9.297674738794388,
+      "peak_date": "2026-12-30",
+      "day14_m": 9.02648779423973,
+      "day30_m": 8.410943409280643,
+      "day45_m": 7.662445695640166,
+      "day60_m": 7.606837379277799
+    },
+    "baja": {
+      "peak_m": 9.336683899689671,
+      "peak_date": "2027-01-10",
+      "day14_m": 9.264130005077511,
+      "day30_m": 8.804385701180742,
+      "day45_m": 8.110323703655258,
+      "day60_m": 8.014560732672159
+    },
+    "media": {
+      "peak_m": 9.579718201895819,
+      "peak_date": "2027-01-19",
+      "day14_m": 9.473482822765,
+      "day30_m": 9.128145586837068,
+      "day45_m": 8.458269707946307,
+      "day60_m": 8.320599280088166
+    },
+    "alta": {
+      "peak_m": 10.276855047034402,
+      "peak_date": "2027-01-19",
+      "day14_m": 10.009749035888936,
+      "day30_m": 9.846297494383109,
+      "day45_m": 9.084099309160946,
+      "day60_m": 8.786355749868044
+    },
+    "muy_alta": {
+      "peak_m": 10.800542948367955,
+      "peak_date": "2027-01-19",
+      "day14_m": 10.394188969289944,
+      "day30_m": 10.418781300223097,
+      "day45_m": 9.670491315711827,
+      "day60_m": 9.283746746214632
+    },
+    "idf_2a": {
+      "peak_m": 10.046132648318336,
+      "peak_date": "2027-01-22",
+      "day14_m": 9.473482822765,
+      "day30_m": 9.792838194165089,
+      "day45_m": 8.791538020940076,
+      "day60_m": 8.290967858563858
+    },
+    "idf_10a": {
+      "peak_m": 10.23861843653412,
+      "peak_date": "2027-01-22",
+      "day14_m": 9.473482822765,
+      "day30_m": 10.008421246536374,
+      "day45_m": 8.903283845562184,
+      "day60_m": 8.269068113553251
+    }
+  },
+  "rainfall_scenarios": {
+    "issue_date": "2026-12-29",
+    "horizon_days": 60,
+    "scenarios": {
+      "muy_baja": {
+        "definition": "lluvia muy baja: 1-14 = P10 (seco) × 0.70; días 15-60 = 0.65 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 278.21,
+          "chaco": 279.8,
+          "oriental": 282.58,
+          "asuncion": 298.13
+        },
+        "days_1_14_mm": {
+          "pantanal": 55.32,
+          "chaco": 97.0,
+          "oriental": 60.69,
+          "asuncion": 61.81
+        },
+        "days_15_60_mm": {
+          "pantanal": 222.89,
+          "chaco": 182.8,
+          "oriental": 221.89,
+          "asuncion": 236.32
+        }
+      },
+      "baja": {
+        "definition": "lluvia baja: 1-14 = P10 (seco); días 15-60 = 0.85 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 370.5,
+          "chaco": 377.62,
+          "oriental": 376.87,
+          "asuncion": 397.33
+        },
+        "days_1_14_mm": {
+          "pantanal": 79.03,
+          "chaco": 138.58,
+          "oriental": 86.7,
+          "asuncion": 88.3
+        },
+        "days_15_60_mm": {
+          "pantanal": 291.47,
+          "chaco": 239.05,
+          "oriental": 290.17,
+          "asuncion": 309.03
+        }
+      },
+      "media": {
+        "definition": "lluvia media (pesimista base): 1-14 = determinístico; días 15-60 = 1.00 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 444.92,
+          "chaco": 456.78,
+          "oriental": 449.69,
+          "asuncion": 473.76
+        },
+        "days_1_14_mm": {
+          "pantanal": 102.02,
+          "chaco": 175.55,
+          "oriental": 108.31,
+          "asuncion": 110.2
+        },
+        "days_15_60_mm": {
+          "pantanal": 342.9,
+          "chaco": 281.23,
+          "oriental": 341.37,
+          "asuncion": 363.56
+        }
+      },
+      "alta": {
+        "definition": "lluvia alta: 1-14 = P90 (húmedo); días 15-60 = 1.25 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 575.39,
+          "chaco": 591.66,
+          "oriental": 606.86,
+          "asuncion": 655.45
+        },
+        "days_1_14_mm": {
+          "pantanal": 146.77,
+          "chaco": 240.12,
+          "oriental": 180.14,
+          "asuncion": 201.0
+        },
+        "days_15_60_mm": {
+          "pantanal": 428.63,
+          "chaco": 351.54,
+          "oriental": 426.72,
+          "asuncion": 454.45
+        }
+      },
+      "muy_alta": {
+        "definition": "lluvia muy alta: 1-14 = P90 × 1.25; días 15-60 = 1.50 × SEAS5",
+        "total_60d_mm": {
+          "pantanal": 697.81,
+          "chaco": 722.0,
+          "oriental": 737.24,
+          "asuncion": 796.59
+        },
+        "days_1_14_mm": {
+          "pantanal": 183.46,
+          "chaco": 300.16,
+          "oriental": 225.18,
+          "asuncion": 251.25
+        },
+        "days_15_60_mm": {
+          "pantanal": 514.35,
+          "chaco": 421.85,
+          "oriental": 512.06,
+          "asuncion": 545.34
+        }
+      },
+      "idf_2a": {
+        "definition": "media + tormenta de diseño IDF 2 años (3 días) inyectada en días 20-22",
+        "total_60d_mm": {
+          "pantanal": 507.53,
+          "chaco": 523.83,
+          "oriental": 528.93,
+          "asuncion": 575.4
+        },
+        "days_1_14_mm": {
+          "pantanal": 102.02,
+          "chaco": 175.55,
+          "oriental": 108.31,
+          "asuncion": 110.2
+        },
+        "days_15_60_mm": {
+          "pantanal": 405.51,
+          "chaco": 348.28,
+          "oriental": 420.61,
+          "asuncion": 465.2
+        }
+      },
+      "idf_10a": {
+        "definition": "media + tormenta de diseño IDF 10 años (3 días) inyectada en días 20-22",
+        "total_60d_mm": {
+          "pantanal": 522.52,
+          "chaco": 544.82,
+          "oriental": 552.69,
+          "asuncion": 618.01
+        },
+        "days_1_14_mm": {
+          "pantanal": 102.02,
+          "chaco": 175.55,
+          "oriental": 108.31,
+          "asuncion": 110.2
+        },
+        "days_15_60_mm": {
+          "pantanal": 420.5,
+          "chaco": 369.27,
+          "oriental": 444.37,
+          "asuncion": 507.81
+        }
+      }
+    },
+    "definitions": {
+      "muy_baja": "lluvia muy baja: 1-14 = P10 (seco) × 0.70; días 15-60 = 0.65 × SEAS5",
+      "baja": "lluvia baja: 1-14 = P10 (seco); días 15-60 = 0.85 × SEAS5",
+      "media": "lluvia media (pesimista base): 1-14 = determinístico; días 15-60 = 1.00 × SEAS5",
+      "alta": "lluvia alta: 1-14 = P90 (húmedo); días 15-60 = 1.25 × SEAS5",
+      "muy_alta": "lluvia muy alta: 1-14 = P90 × 1.25; días 15-60 = 1.50 × SEAS5",
+      "idf_2a": "media + tormenta de diseño IDF 2 años (3 días) inyectada en días 20-22",
+      "idf_10a": "media + tormenta de diseño IDF 10 años (3 días) inyectada en días 20-22"
+    },
+    "oni": {
+      "source": "https://psl.noaa.gov/data/correlation/oni.data",
+      "updated_at": "2026-12-29T22:00:20",
+      "latest_valid": {
+        "year": 2026,
+        "month": 10,
+        "oni_c": 2.73
+      },
+      "phase": "El Niño",
+      "strength": "strong",
+      "last_12_valid_months": [
+        {
+          "year": 2025,
+          "month": 11,
+          "oni": -0.61
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "oni": -0.6
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "oni": -0.39
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "oni": -0.21
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "oni": 0.11
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "oni": 0.46
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "oni": 0.95
+        },
+        {
+          "year": 2026,
+          "month": 6,
+          "oni": 1.39
+        },
+        {
+          "year": 2026,
+          "month": 7,
+          "oni": 1.8
+        },
+        {
+          "year": 2026,
+          "month": 8,
+          "oni": 2.16
+        },
+        {
+          "year": 2026,
+          "month": 9,
+          "oni": 2.51
+        },
+        {
+          "year": 2026,
+          "month": 10,
+          "oni": 2.73
+        }
+      ],
+      "el_nino_years_1995_2025": [
+        1953,
+        1957,
+        1958,
+        1963,
+        1965,
+        1969,
+        1972,
+        1977,
+        1982,
+        1987,
+        1991,
+        1992,
+        1997,
+        2002,
+        2015,
+        2019,
+        2023
+      ]
+    },
+    "seasonal_api": "ECMWF SEAS5 51 miembros vía Open-Meteo Seasonal API",
+    "seasonal_60d_cumulative_mm": {
+      "pantanal": {
+        "0.1": 354.4466666666667,
+        "0.25": 395.4000000000001,
+        "0.5": 445.06666666666666,
+        "0.75": 512.5266666666666,
+        "0.9": 531.1533333333333
+      },
+      "chaco": {
+        "0.1": 346.455,
+        "0.25": 394.40125,
+        "0.5": 436.71000000000004,
+        "0.75": 469.76,
+        "0.9": 510.9125
+      },
+      "oriental": {
+        "0.1": 355.1185714285715,
+        "0.25": 387.71285714285716,
+        "0.5": 442.1042857142857,
+        "0.75": 537.4435714285714,
+        "0.9": 581.3957142857141
+      },
+      "asuncion": {
+        "0.1": 321.76,
+        "0.25": 369.28999999999996,
+        "0.5": 454.0233333333333,
+        "0.75": 576.7933333333333,
+        "0.9": 788.3799999999998
+      }
+    },
+    "idf_3day_return_levels_mm": {
+      "pantanal_2a": 62.61,
+      "pantanal_10a": 77.6,
+      "chaco_2a": 67.05,
+      "chaco_10a": 88.04,
+      "oriental_2a": 79.24,
+      "oriental_10a": 103.0,
+      "asuncion_2a": 101.64,
+      "asuncion_10a": 144.25
+    },
+    "first_14_days_source": "Open-Meteo forecast/ensemble (ECMWF IFS 0.25)",
+    "days_15_60_source": "Open-Meteo Seasonal API (ECMWF SEAS5) + multiplicadores de escenario"
+  },
+  "backtest_test_2023_2026": {
+    "n_origins": 67,
+    "stride_days": 21,
+    "by_horizon": {
+      "14": {
+        "model": {
+          "n": 67,
+          "rmse_m": 0.4023247862426852,
+          "mae_m": 0.30679837880604016,
+          "mape_pct": 42.06646899346499,
+          "nse": 0.9272399729104815,
+          "kge": 0.9629244863421881,
+          "bias_m": 0.008638585214366572,
+          "max_abs_error_m": 1.0876131257551778
+        },
+        "persistence": {
+          "n": 67,
+          "rmse_m": 0.5859575655768227,
+          "mae_m": 0.4423880597014925,
+          "mape_pct": 54.26266810261402,
+          "nse": 0.8456624486368084,
+          "kge": 0.9228207052603782,
+          "bias_m": -0.00029850746268657075,
+          "max_abs_error_m": 1.7500000000000002
+        },
+        "climatology": {
+          "n": 67,
+          "rmse_m": 2.2552277576346853,
+          "mae_m": 1.9840298507462684,
+          "mape_pct": 364.08522475199845,
+          "nse": -1.2862308995337228,
+          "kge": -0.6562774477868742,
+          "bias_m": 1.8523880597014928,
+          "max_abs_error_m": 4.0600000000000005
+        }
+      },
+      "30": {
+        "model": {
+          "n": 67,
+          "rmse_m": 0.7217934987710257,
+          "mae_m": 0.5577630613422827,
+          "mape_pct": 61.009957492838886,
+          "nse": 0.7602604825180326,
+          "kge": 0.8612216510682815,
+          "bias_m": -0.03701705374155799,
+          "max_abs_error_m": 1.9722151071498808
+        },
+        "persistence": {
+          "n": 67,
+          "rmse_m": 1.058688290065772,
+          "mae_m": 0.7934328358208954,
+          "mape_pct": 87.01537071347087,
+          "nse": 0.4842373201394048,
+          "kge": 0.7426645038525528,
+          "bias_m": -0.0492537313432836,
+          "max_abs_error_m": 3.16
+        },
+        "climatology": {
+          "n": 67,
+          "rmse_m": 2.2025202660561516,
+          "mae_m": 1.93,
+          "mape_pct": 408.9190312615088,
+          "nse": -1.2323049444224274,
+          "kge": -0.5670625524463231,
+          "bias_m": 1.7905970149253734,
+          "max_abs_error_m": 4.34
+        }
+      },
+      "45": {
+        "model": {
+          "n": 67,
+          "rmse_m": 0.9268607003118807,
+          "mae_m": 0.7559300119499278,
+          "mape_pct": 82.113744688574,
+          "nse": 0.6223215913652649,
+          "kge": 0.8019945785432997,
+          "bias_m": -0.08410841341918031,
+          "max_abs_error_m": 1.971996284354223
+        },
+        "persistence": {
+          "n": 67,
+          "rmse_m": 1.3478169192294605,
+          "mae_m": 1.0738805970149254,
+          "mape_pct": 131.3151518488103,
+          "nse": 0.2013526978958311,
+          "kge": 0.5917008728343203,
+          "bias_m": -0.09865671641791046,
+          "max_abs_error_m": 3.98
+        },
+        "climatology": {
+          "n": 67,
+          "rmse_m": 2.2301363655514934,
+          "mae_m": 1.9455223880597015,
+          "mape_pct": 469.24984049528763,
+          "nse": -1.186533121600314,
+          "kge": -0.5355756898377437,
+          "bias_m": 1.761194029850746,
+          "max_abs_error_m": 4.14
+        }
+      },
+      "60": {
+        "model": {
+          "n": 67,
+          "rmse_m": 1.221285784052845,
+          "mae_m": 0.9650426266187204,
+          "mape_pct": 95.28177454675482,
+          "nse": 0.4636928018509753,
+          "kge": 0.7144751041106296,
+          "bias_m": -0.12004050392193114,
+          "max_abs_error_m": 4.113832210479838
+        },
+        "persistence": {
+          "n": 67,
+          "rmse_m": 1.6817017855500982,
+          "mae_m": 1.3138805970149257,
+          "mape_pct": 155.36483687297547,
+          "nse": -0.016897062526478823,
+          "kge": 0.42102082877694824,
+          "bias_m": -0.17208955223880598,
+          "max_abs_error_m": 5.510000000000001
+        },
+        "climatology": {
+          "n": 67,
+          "rmse_m": 2.28299055966563,
+          "mae_m": 1.9566417910447762,
+          "mape_pct": 374.58003152943843,
+          "nse": -0.8740762353198166,
+          "kge": -0.46711969300736556,
+          "bias_m": 1.6878358208955224,
+          "max_abs_error_m": 5.0
+        }
+      }
+    },
+    "residual_quantiles_file": "H:\\modelopredictivoinundaciones\\reports\\long_residual_quantiles.csv"
+  },
+  "predictive_bands": {
+    "method": "mezcla de 5 clases de lluvia (muy_baja..muy_alta, pesos 0.10/0.20/0.40/0.20/0.10) + residuales empíricos por horizonte del backtest largo",
+    "weights": {
+      "muy_baja": 0.1,
+      "baja": 0.2,
+      "media": 0.4,
+      "alta": 0.2,
+      "muy_alta": 0.1
+    },
+    "day14": {
+      "p05_m": 8.634901020946257,
+      "p50_m": 9.555425731981916,
+      "p95_m": 10.538686973631123
+    },
+    "day30": {
+      "p05_m": 7.6329481385435685,
+      "p50_m": 9.256819729576753,
+      "p95_m": 10.686284767995085
+    },
+    "day60": {
+      "p05_m": 6.237134126302095,
+      "p50_m": 8.226480291737598,
+      "p95_m": 10.287151635691249
+    }
+  }
+}

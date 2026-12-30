@@ -1,0 +1,32 @@
+{
+  "reference_url": "https://bpereirapy.github.io/riopy-asuncion/index.html",
+  "fetched_at": "2026-12-29T21:30:45",
+  "first_forecast_date": "2026-12-29",
+  "last_forecast_date": "2027-02-26",
+  "n_forecast_days": 60,
+  "last_observed_reference": {
+    "date": "2026-12-28",
+    "nivel_m": 9.23
+  },
+  "overlap_dates": [
+    "2026-12-30",
+    "2027-01-12"
+  ],
+  "overlap_days": 14,
+  "our_peak_overlap": {
+    "date": "2027-01-10",
+    "nivel_normal_m": 9.525790376330551
+  },
+  "reference_peak_overlap": {
+    "date": "2027-01-02",
+    "riopy_median_m": 9.348874263126502
+  },
+  "mean_error_our_minus_ref_m": 0.05546194902012085,
+  "mae_vs_ref_m": 0.2254412155537157,
+  "rmse_vs_ref_m": 0.2623275123415861,
+  "max_abs_diff_m": 0.47506316950163097,
+  "reference_full_peak": {
+    "date": "2027-01-02",
+    "riopy_median_m": 9.348874263126502
+  }
+}
