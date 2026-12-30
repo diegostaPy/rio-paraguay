@@ -1,6 +1,6 @@
 {
   "issued": "2026-12-30",
-  "generated_at": "2026-12-30T09:06:54",
+  "generated_at": "2026-12-30T09:21:38",
   "model": "nlinear_asuncion_h14",
   "horizon_days": 60,
   "last_observed": {

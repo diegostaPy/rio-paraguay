@@ -29,7 +29,7 @@ El proyecto se creó en el contexto de la emergencia climática y las necesidade
 
 Las predicciones tienen incertidumbre. Las bandas sombreadas representan una estimación de dispersión del pronóstico, mientras que los escenarios de lluvia son hipótesis de alta, media o baja precipitación y no constituyen pronósticos probabilísticos calibrados. La incertidumbre aumenta con el horizonte, especialmente a 60 días.
 
-El modelo es preliminar y experimental. Debe ser validado por los grupos técnicos antes de cualquier uso operativo. No reemplaza avisos oficiales, no constituye una alerta de inundación y no estima la superficie o la mancha de inundación.
+El modelo es preliminar y experimental. Requiere validación especializada antes de cualquier uso operativo. No es una alerta de inundación y no estima la superficie o la mancha de inundación.
 
 ## Papers y referencias
 

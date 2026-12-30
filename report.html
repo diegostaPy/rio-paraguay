@@ -51,18 +51,18 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
     <a href="#grupo">Grupo FIUNA/UCA</a>
     <a href="#comite">Comité CECAM-CONACYT</a>
   </nav>
-  <span class="status">Último dato DMH: 2026-12-30</span>
+<span class="status">Último dato observado: 2026-12-30</span>
 </div>
 <div class="top"><div class="wrap">
 <h1>FloodCast Paraguay · Reporte preliminar</h1>
 <p>Pronóstico preliminar del nivel del río Paraguay en Asunción y estaciones del tramo inferior · reporte de datos y modelo</p>
 </div></div>
 <main class="wrap">
-<div class="warn"><strong>Modelo preliminar de investigación.</strong> Debe ser validado por la DMH/DINAC y por el grupo de hidrología antes de cualquier uso operativo. No reemplaza avisos oficiales, no es una alerta de inundación y no estima mancha de inundación. Los escenarios de 60 días son hipótesis de lluvia, no un pronóstico probabilístico calificado.</div>
+<div class="warn"><strong>Modelo preliminar de investigación.</strong> Requiere validación especializada antes de cualquier uso operativo. No es una alerta de inundación. No reemplaza avisos oficiales ni estima mancha de inundación. Los escenarios de 60 días son hipótesis de lluvia, no un pronóstico probabilístico calificado.</div>
 <div class="warn" style="background:#eef6ff;border-left-color:#1f4e79"><strong>Estado de datos:</strong> Datos observados hasta el 2026-12-30 (actualizado).</div>
 <div class="content">
 <p><a class="btn" href="index.html">Abrir dashboard interactivo</a><a class="btn" href="#datos">Ver qué datos se usaron</a></p>
-<p>Emisión de referencia: <strong>2026-12-30</strong>. Último nivel observado en Asunción: <strong>9.33 m</strong>. Contexto ENSO: <strong>El Niño strong (ONI +2.73 °C, 2026-10)</strong> (NOAA ONI). Reporte generado: 2026-12-30 09:09.</p>
+<p>Emisión de referencia: <strong>2026-12-30</strong>. Último nivel observado en Asunción: <strong>9.33 m</strong>. Contexto ENSO: <strong>El Niño strong (ONI +2.73 °C, 2026-10)</strong> (NOAA ONI). Reporte generado: 2026-12-30 09:22.</p>
 
 <h2 id="datos">1. Qué datos se usaron</h2>
 <p>El modelo estima el nivel del río Paraguay (metros) a partir de observaciones diarias y de productos abiertos que se actualizan automáticamente:</p>
@@ -162,7 +162,7 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 <li><a href="https://ieeexplore.ieee.org/abstract/document/10409420" target="_blank" rel="noopener"><em>Comparative Analysis of Statistical and Recurrent Neural Network Models for Short-Term River Level Forecasting in the Paraguay River</em></a> — IEEE Xplore (referencia de modelos estadísticos y RNN para el río Paraguay).</li>
 <li><a href="https://ieeexplore.ieee.org/abstract/document/11420517" target="_blank" rel="noopener"><em>GRU-Based Prediction of Paraguay River Levels using Hydro-meteorological Co-variates and Periodic Retraining</em></a> — IEEE Xplore (referencia GRU con covariables hidrometeorológicas y reentrenamiento periódico; reporta NSE 0.9455 y RMSE 0.5084 m en 2013–2022 con horizonte de 28 días).</li>
 </ol>
-<p>Este trabajo retoma esa línea y la simplifica a un NLinear operativo diario con fuentes abiertas, horizonte de 14 días y escenarios extendidos a 60 días. El modelo es preliminar y requiere validación independiente con la DMH/DINAC y el grupo de hidrología.</p>
+<p>Este trabajo retoma esa línea y la simplifica a un NLinear operativo diario con fuentes abiertas, horizonte de 14 días y escenarios extendidos a 60 días. El modelo es preliminar y requiere validación especializada; no es una alerta.</p>
 
 <h2 id="grupo">6. Grupo de hidrología FIUNA / UCA y proyecto Mburicaó</h2>
 <p>El grupo de hidrología de la <strong>Facultad de Ingeniería de la Universidad Nacional de Asunción (FIUNA)</strong> y la <strong>Universidad Católica (UCA)</strong> desarrolla investigación en hidrología urbana, sensores de bajo costo, modelos de aprendizaje automático y ciencia ciudadana. Un espacio de referencia es el proyecto <a href="https://mburicaocastai.github.io/v1/es/acerca-de/" target="_blank" rel="noopener">Monitoreo Urbano Mburicaó</a>, liderado por FIUNA, con investigadores principales Dr. Andrés Wehrle y Dr. Diego H. Stalder, y colaboración de la UCA en formación de recursos humanos (Federico Morán, FIUNA-UCA). El proyecto monitorea el arroyo Mburicaó en Asunción con sensores de nivel, pluviómetros y estaciones meteorológicas cada 10 minutos, modelos SVM/regresión multilineal y plataformas de visualización en tiempo real.</p>
@@ -182,7 +182,7 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 
 <h2>8. Limitaciones</h2>
 <ul>
-<li>Modelo preliminar: requiere validación independiente, revisión hidrológica y validación oficial antes de uso operativo.</li>
+<li>Modelo preliminar: requiere validación especializada antes de uso operativo.</li>
 <li>El horizonte calibrado es 14 días; la extrapolación a 60 días es experimental y su error crece (~1.2 m de RMSE a 60 días).</li>
 <li>El multi-salida se entrenó con legacy hasta 2023-03 y se transfirió a la ventana 2026 (faltan niveles 2023–2026 de Villeta, Alberdi y Pilar; Concepción sí tiene serie continua).</li>
 <li>El pronóstico es de nivel, no de mancha de inundación ni alerta oficial; el caudal GloFAS es modelado.</li>
@@ -191,6 +191,6 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 <p class="small">Este sitio publica solo el reporte y las predicciones; no incluye datos crudos, modelos ni rutas locales. El dashboard es autocontenido y funciona sin servidor.</p>
 </div>
 </main>
-<footer>FloodCast Paraguay · Reporte preliminar de investigación · No reemplaza avisos oficiales de la DMH/DINAC</footer>
+<footer>FloodCast Paraguay · Reporte preliminar de investigación · No es una alerta</footer>
 </body>
 </html>
