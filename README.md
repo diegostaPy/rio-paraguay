@@ -39,7 +39,8 @@ El modelo es preliminar y experimental. Debe ser validado por los grupos técnic
 
 - [Sitio publicado en GitHub Pages](https://diegostapy.github.io/rio-paraguay/) y [repositorio en GitHub](https://github.com/diegostaPy/rio-paraguay).
 - [Proyecto Monitoreo Urbano Mburicaó (FIUNA/UCA)](https://mburicaocastai.github.io/v1/es/acerca-de/) y [publicaciones del grupo](https://mburicaocastai.github.io/v1/es/publicaciones/).
-- [riopy-asuncion](https://bpereirapy.github.io/riopy-asuncion/index.html): referencia GR4J usada para comparar la extrapolación de corto plazo.
+- [Observatorio GeoLab de la Agencia Espacial del Paraguay (AEP)](https://geolabaep.github.io/geolab-observatorio/): monitoreo con datos en tiempo real.
+- [riopy-asuncion](https://bpereirapy.github.io/riopy-asuncion): pronóstico del grupo FIUNA con el modelo físico GR4J, como referencia complementaria que puede reducir la dependencia de estimaciones inconsistentes de caudal y lluvia.
 - [Resumen de la reunión CECAM-CONACYT](https://www.instagram.com/p/DhgOiIZssTx/).
 
 ## Contexto interinstitucional
