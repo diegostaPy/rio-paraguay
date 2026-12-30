@@ -58,18 +58,18 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 <p>Pronóstico preliminar del nivel del río Paraguay en Asunción y estaciones del tramo inferior · reporte de datos y modelo</p>
 </div></div>
 <main class="wrap">
-<div class="warn"><strong>Modelo preliminar de investigación.</strong> Debe ser validado por el grupo de hidrología antes de cualquier uso operativo. No reemplaza avisos oficiales, no es una alerta de inundación y no estima mancha de inundación. Los escenarios de 60 días son hipótesis de lluvia, no un pronóstico probabilístico calificado.</div>
+<div class="warn"><strong>Modelo preliminar de investigación.</strong> Debe ser validado por la DMH/DINAC y por el grupo de hidrología antes de cualquier uso operativo. No reemplaza avisos oficiales, no es una alerta de inundación y no estima mancha de inundación. Los escenarios de 60 días son hipótesis de lluvia, no un pronóstico probabilístico calificado.</div>
 <div class="warn" style="background:#eef6ff;border-left-color:#1f4e79"><strong>Estado de datos:</strong> Datos observados hasta el 2026-12-30 (actualizado).</div>
 <div class="content">
 <p><a class="btn" href="index.html">Abrir dashboard interactivo</a><a class="btn" href="#datos">Ver qué datos se usaron</a></p>
-<p>Emisión de referencia: <strong>2026-12-30</strong>. Último nivel observado en Asunción: <strong>9.33 m</strong>. Contexto ENSO: <strong>El Niño strong (ONI +2.73 °C, 2026-10)</strong> (NOAA ONI). Reporte generado: 2026-12-30 07:57.</p>
+<p>Emisión de referencia: <strong>2026-12-30</strong>. Último nivel observado en Asunción: <strong>9.33 m</strong>. Contexto ENSO: <strong>El Niño strong (ONI +2.73 °C, 2026-10)</strong> (NOAA ONI). Reporte generado: 2026-12-30 09:09.</p>
 
 <h2 id="datos">1. Qué datos se usaron</h2>
 <p>El modelo estima el nivel del río Paraguay (metros) a partir de observaciones diarias y de productos abiertos que se actualizan automáticamente:</p>
 <table>
 <thead><tr><th>Fuente</th><th>Cobertura</th><th>Para qué se usa</th></tr></thead>
 <tbody>
-<tr><td><strong>Niveles DMH/DINAC</strong> (estaciones convencionales, scrape diario)</td><td>1995–2026 diario; Asunción 2023-02-18→2026-12-30; 2026-05-18→2026-12-30 de Villeta/Alberdi/Pilar; Rosario 2023–2026</td><td>Nivel observado de Asunción y niveles aguas arriba (incluida Rosario)</td></tr>
+<tr><td><strong>Niveles DMH/DINAC</strong> (estaciones convencionales, scrape diario)</td><td>1995–2026 diario; Asunción 2023-02-18→2026-12-30; 2026-05-18→2026-12-30 de Villeta/Alberdi/Pilar; Concepción 2023–2026; Rosario 2023–2026</td><td>Nivel observado de Asunción y niveles aguas arriba (incluida Rosario); Concepción es salida del multi-salida</td></tr>
 <tr><td><strong>Niveles históricos legacy</strong></td><td>1904–2023</td><td>Historia larga para entrenar: 1995–2023</td></tr>
 <tr><td><strong>Open-Meteo Archive</strong> (ERA5/ERA5-Land)</td><td>1994–2026 diario</td><td>Lluvia diaria en 20 puntos de 4 regiones</td></tr>
 <tr><td><strong>Open-Meteo Forecast/Ensemble</strong> (ECMWF IFS, 51 miembros)</td><td>+16 días</td><td>Lluvia de los primeros 14 días y escenarios P10/P50/P90</td></tr>
@@ -86,9 +86,9 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 <p>Se compararon GRU/LSTM, XGBoost, TiDE, DLinear y NLinear. El <strong>NLinear de Darts</strong> fue el mejor validado y el más simple/rápido, por lo que es el modelo final. Es un mapeo lineal normalizado sobre la última ventana, con covariables exógenas:</p>
 <ul>
 <li><strong>Entrada:</strong> 180 días de historia; niveles de Fuerte Olimpo, Bahía Negra, Vallemi, Concepción y Rosario; caudal GloFAS de 3 puntos; lluvia diaria de 4 regiones con acumulados de 7/14/30/90/180/365 días; calendario.</li>
-<li><strong>Salida:</strong> nivel de Asunción a 14 días (directo). Un segundo modelo multi-salida estima Asunción, Villeta, Alberdi y Pilar.</li>
+<li><strong>Salida:</strong> nivel de Asunción a 14 días (directo). Un segundo modelo multi-salida estima Asunción, Villeta, Alberdi, Pilar y Concepción.</li>
 <li><strong>Entrenamiento:</strong> 1995–2019; validación 2020–2022; test 2023–2026; escalado <code>StandardScaler</code> ajustado solo con entrenamiento; GPU NVIDIA RTX 3060; Adam lr 1e-3, batch 64, early stopping.</li>
-<li><strong>Extrapolación:</strong> 14 días con NLinear directo; 60 días por bloques de 14 con persistencia de niveles aguas arriba/GloFAS; escenarios de lluvia muy baja→muy alta + IDF; bandas P5–P95 con residuales del backtest largo.</li>
+<li><strong>Extrapolación:</strong> 14 días con NLinear directo; 60 días por bloques de 14 con persistencia de niveles aguas arriba/GloFAS; escenarios de lluvia enero seco, muy baja→muy alta + IDF; bandas P5–P95 con residuales del backtest largo.</li>
 <li><strong>Multi-salida 7/14/60:</strong> transferencia normalizada usando la forma del NLinear final de Asunción + offset reciente de 30 días por estación, anclada al último nivel observado y con blend de 3 días con riopy-asuncion en Asunción.</li>
 </ul>
 <div class="cards">
@@ -116,30 +116,32 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 <img src="assets/img/eventos_2015_2025.png" alt="Evaluación por eventos y ventanas de pronóstico a 14 días">
 <img src="assets/img/serie_2015_2025_predicciones.png" alt="Serie observada y pronósticos a 14 días en eventos">
 
-<h3>Multi-salida (Asunción, Villeta, Alberdi y Pilar)</h3>
+<h3>Multi-salida (Asunción, Villeta, Alberdi, Pilar y Concepción)</h3>
 <table><thead><tr><th>Estación</th><th>Con covariables RMSE/NSE (test)</th><th>Solo nivel RMSE/NSE (test)</th><th>Persistencia RMSE</th></tr></thead><tbody>
-<tr><td>Asunción</td><td>0.354 / 0.962</td><td>0.387 / 0.955</td><td>0.452</td></tr>
-<tr><td>Villeta</td><td>0.508 / 0.928</td><td>0.387 / 0.958</td><td>0.460</td></tr>
-<tr><td>Alberdi</td><td>0.359 / 0.972</td><td>0.367 / 0.971</td><td>0.543</td></tr>
-<tr><td>Pilar</td><td>0.311 / 0.975</td><td>0.340 / 0.970</td><td>0.473</td></tr>
+<tr><td>Asunción</td><td>0.328 / 0.968</td><td>0.347 / 0.964</td><td>0.452</td></tr>
+<tr><td>Villeta</td><td>0.348 / 0.966</td><td>0.349 / 0.966</td><td>0.460</td></tr>
+<tr><td>Alberdi</td><td>0.373 / 0.970</td><td>0.375 / 0.970</td><td>0.543</td></tr>
+<tr><td>Pilar</td><td>0.361 / 0.967</td><td>0.345 / 0.969</td><td>0.473</td></tr>
+<tr><td>Concepción</td><td>0.376 / 0.918</td><td>0.375 / 0.918</td><td>0.382</td></tr>
 
 </tbody></table>
-<p>Promedios de las 4 estaciones en train/validation/test:</p>
+<p>Promedios de las 5 estaciones en train/validation/test:</p>
 <table><thead><tr><th>Modelo</th><th>Split</th><th>RMSE (m)</th><th>NSE</th><th>RMSE h=14 (m)</th><th>NSE h=14</th></tr></thead><tbody>
-<tr><td>con covariables</td><td>test</td><td>0.383</td><td>0.959</td><td>0.569</td><td>0.911</td></tr>
-<tr><td>con covariables</td><td>train</td><td>0.355</td><td>0.946</td><td>0.494</td><td>0.897</td></tr>
-<tr><td>con covariables</td><td>validation</td><td>0.337</td><td>0.941</td><td>0.459</td><td>0.890</td></tr>
-<tr><td>solo nivel</td><td>test</td><td>0.370</td><td>0.964</td><td>0.601</td><td>0.904</td></tr>
-<tr><td>solo nivel</td><td>train</td><td>0.300</td><td>0.962</td><td>0.462</td><td>0.910</td></tr>
-<tr><td>solo nivel</td><td>validation</td><td>0.255</td><td>0.967</td><td>0.415</td><td>0.911</td></tr>
+<tr><td>con covariables</td><td>test</td><td>0.357</td><td>0.958</td><td>0.513</td><td>0.909</td></tr>
+<tr><td>con covariables</td><td>train</td><td>0.317</td><td>0.953</td><td>0.427</td><td>0.913</td></tr>
+<tr><td>con covariables</td><td>validation</td><td>0.321</td><td>0.940</td><td>0.440</td><td>0.888</td></tr>
+<tr><td>solo nivel</td><td>test</td><td>0.358</td><td>0.957</td><td>0.575</td><td>0.893</td></tr>
+<tr><td>solo nivel</td><td>train</td><td>0.296</td><td>0.958</td><td>0.456</td><td>0.901</td></tr>
+<tr><td>solo nivel</td><td>validation</td><td>0.255</td><td>0.960</td><td>0.407</td><td>0.903</td></tr>
 
 </tbody></table>
 <img src="assets/img/multioutput_test.png" alt="Test multi-salida con covariables vs solo nivel histórico">
 
 <h2 id="escenarios">4. Escenarios de lluvia y extrapolación</h2>
-<p>Primeros 14 días: ensamble de alta resolución Open-Meteo/ECMWF. Días 15–60: SEAS5 + multiplicadores de escenario. Los mm son el acumulado medio simulado de las 4 regiones. Los escenarios IDF 2 y 10 años inyectan una tormenta de diseño de 3 días en los días 20–22.</p>
+<p>Primeros 14 días: ensamble de alta resolución Open-Meteo/ECMWF. Días 15–60: SEAS5 + multiplicadores de escenario. Los mm son el acumulado medio simulado de las 4 regiones. Los escenarios IDF 2 y 10 años inyectan una tormenta de diseño de 3 días en los días 20–22. El escenario <strong>enero_seco</strong> usa la mitad de la lluvia diaria de <strong>muy_baja</strong> (0.5 × muy_baja) en todo el horizonte; no usa IDF porque la IDF describe lluvias máximas, no sequía.</p>
 <table><thead><tr><th>Escenario</th><th>Lluvia 1–14 d (mm)</th><th>Lluvia 60 d (mm)</th><th>Pico nivel (m)</th><th>Fecha pico</th><th>Día 60 (m)</th></tr></thead><tbody>
 <tr><td><strong>muy_baja</strong></td><td>64</td><td>281</td><td>9.46</td><td>2027-01-16</td><td>8.68</td></tr>
+<tr><td><strong>enero_seco</strong></td><td>32</td><td>140</td><td>9.32</td><td>2027-01-03</td><td>7.76</td></tr>
 <tr><td><strong>baja</strong></td><td>92</td><td>375</td><td>9.70</td><td>2027-01-16</td><td>9.27</td></tr>
 <tr><td><strong>media</strong></td><td>118</td><td>451</td><td>10.07</td><td>2027-02-17</td><td>9.74</td></tr>
 <tr><td><strong>alta</strong></td><td>175</td><td>591</td><td>10.88</td><td>2027-02-17</td><td>10.56</td></tr>
@@ -182,7 +184,7 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 <ul>
 <li>Modelo preliminar: requiere validación independiente, revisión hidrológica y validación oficial antes de uso operativo.</li>
 <li>El horizonte calibrado es 14 días; la extrapolación a 60 días es experimental y su error crece (~1.2 m de RMSE a 60 días).</li>
-<li>El multi-salida se entrenó con legacy hasta 2023-03 y se transfirió a la ventana 2026 (faltan niveles 2023–2026 de Villeta, Alberdi y Pilar).</li>
+<li>El multi-salida se entrenó con legacy hasta 2023-03 y se transfirió a la ventana 2026 (faltan niveles 2023–2026 de Villeta, Alberdi y Pilar; Concepción sí tiene serie continua).</li>
 <li>El pronóstico es de nivel, no de mancha de inundación ni alerta oficial; el caudal GloFAS es modelado.</li>
 <li>Los escenarios de lluvia son hipótesis; no constituyen un pronóstico probabilístico calibrado de precipitación.</li>
 </ul>

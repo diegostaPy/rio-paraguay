@@ -31,6 +31,27 @@
           "asuncion": 239.41
         }
       },
+      "enero_seco": {
+        "definition": "enero seco: mitad de la lluvia diaria de muy_baja (0.5 × muy_baja) en todo el horizonte",
+        "total_60d_mm": {
+          "pantanal": 138.34,
+          "chaco": 135.29,
+          "oriental": 139.2,
+          "asuncion": 148.28
+        },
+        "days_1_14_mm": {
+          "pantanal": 28.37,
+          "chaco": 44.02,
+          "oriental": 27.6,
+          "asuncion": 28.58
+        },
+        "days_15_60_mm": {
+          "pantanal": 109.97,
+          "chaco": 91.27,
+          "oriental": 111.59,
+          "asuncion": 119.7
+        }
+      },
       "baja": {
         "definition": "lluvia baja: 1-14 = P10 (seco); días 15-60 = 0.85 × SEAS5",
         "total_60d_mm": {
@@ -160,6 +181,7 @@
     },
     "definitions": {
       "muy_baja": "lluvia muy baja: 1-14 = P10 (seco) × 0.70; días 15-60 = 0.65 × SEAS5",
+      "enero_seco": "enero seco: mitad de la lluvia diaria de muy_baja (0.5 × muy_baja) en todo el horizonte",
       "baja": "lluvia baja: 1-14 = P10 (seco); días 15-60 = 0.85 × SEAS5",
       "media": "lluvia media (pesimista base): 1-14 = determinístico; días 15-60 = 1.00 × SEAS5",
       "alta": "lluvia alta: 1-14 = P90 (húmedo); días 15-60 = 1.25 × SEAS5",
@@ -168,7 +190,7 @@
       "idf_10a": "media + tormenta de diseño IDF 10 años (3 días) inyectada en días 20-22"
     },
     "oni": {
-      "updated_at": "2026-12-30T07:37:51",
+      "updated_at": "2026-12-30T09:06:38",
       "latest_valid": {
         "year": 2026,
         "month": 10,
@@ -299,6 +321,7 @@
       "asuncion_2a": 101.64,
       "asuncion_10a": 144.25
     },
+    "enero_seco_note": "Escenario seco: mitad de la lluvia diaria de muy_baja (0.5 × muy_baja) en todo el horizonte.",
     "first_14_days_source": "Open-Meteo forecast/ensemble (ECMWF IFS 0.25)",
     "days_15_60_source": "Open-Meteo Seasonal API (ECMWF SEAS5) + multiplicadores de escenario"
   },
@@ -311,6 +334,7 @@
       "final_p95_m": 9.713343222872703,
       "scenario_final_m": {
         "muy_baja": 9.117202014548823,
+        "enero_seco": 9.015467623707003,
         "baja": 9.204402920984668,
         "media": 9.284395134525203,
         "alta": 9.462278859135553,
@@ -326,6 +350,7 @@
       "final_p95_m": 9.683343222872704,
       "scenario_final_m": {
         "muy_baja": 9.087202014548824,
+        "enero_seco": 8.985467623707004,
         "baja": 9.174402920984669,
         "media": 9.254395134525204,
         "alta": 9.432278859135554,
@@ -341,6 +366,7 @@
       "final_p95_m": 11.173343222872703,
       "scenario_final_m": {
         "muy_baja": 10.577202014548822,
+        "enero_seco": 10.475467623707003,
         "baja": 10.664402920984667,
         "media": 10.744395134525202,
         "alta": 10.922278859135552,
@@ -356,12 +382,29 @@
       "final_p95_m": 10.123343222872704,
       "scenario_final_m": {
         "muy_baja": 9.527202014548823,
+        "enero_seco": 9.425467623707004,
         "baja": 9.614402920984668,
         "media": 9.694395134525204,
         "alta": 9.872278859135553,
         "muy_alta": 10.009415265703145,
         "idf_2a": 9.694395134525204,
         "idf_10a": 9.694395134525204
+      }
+    },
+    "concepcion_7d": {
+      "media_peak_m": 9.482196976126064,
+      "media_peak_date": "2027-01-03",
+      "final_p05_m": 8.743068177315422,
+      "final_p95_m": 9.643343222872703,
+      "scenario_final_m": {
+        "muy_baja": 9.047202014548823,
+        "enero_seco": 8.945467623707003,
+        "baja": 9.134402920984668,
+        "media": 9.214395134525203,
+        "alta": 9.392278859135553,
+        "muy_alta": 9.529415265703145,
+        "idf_2a": 9.214395134525203,
+        "idf_10a": 9.214395134525203
       }
     },
     "asuncion_14d": {
@@ -371,6 +414,7 @@
       "final_p95_m": 10.813005264730975,
       "scenario_final_m": {
         "muy_baja": 9.534625996284527,
+        "enero_seco": 9.288926221250804,
         "baja": 9.745225803456291,
         "media": 9.94217933292418,
         "alta": 10.374515225436173,
@@ -386,6 +430,7 @@
       "final_p95_m": 10.783005264730976,
       "scenario_final_m": {
         "muy_baja": 9.504625996284528,
+        "enero_seco": 9.258926221250805,
         "baja": 9.715225803456292,
         "media": 9.91217933292418,
         "alta": 10.344515225436174,
@@ -401,6 +446,7 @@
       "final_p95_m": 12.273005264730974,
       "scenario_final_m": {
         "muy_baja": 10.994625996284526,
+        "enero_seco": 10.748926221250803,
         "baja": 11.20522580345629,
         "media": 11.40217933292418,
         "alta": 11.834515225436173,
@@ -416,12 +462,29 @@
       "final_p95_m": 11.223005264730975,
       "scenario_final_m": {
         "muy_baja": 9.944625996284527,
+        "enero_seco": 9.698926221250805,
         "baja": 10.155225803456291,
         "media": 10.35217933292418,
         "alta": 10.784515225436174,
         "muy_alta": 11.117337420240949,
         "idf_2a": 10.35217933292418,
         "idf_10a": 10.35217933292418
+      }
+    },
+    "concepcion_14d": {
+      "media_peak_m": 9.88338415917647,
+      "media_peak_date": "2027-01-13",
+      "final_p05_m": 9.117376229333022,
+      "final_p95_m": 10.743005264730975,
+      "scenario_final_m": {
+        "muy_baja": 9.464625996284527,
+        "enero_seco": 9.218926221250804,
+        "baja": 9.675225803456291,
+        "media": 9.87217933292418,
+        "alta": 10.304515225436173,
+        "muy_alta": 10.637337420240948,
+        "idf_2a": 9.87217933292418,
+        "idf_10a": 9.87217933292418
       }
     },
     "asuncion_60d": {
@@ -431,6 +494,7 @@
       "final_p95_m": 11.688717295255334,
       "scenario_final_m": {
         "muy_baja": 8.7561903285652,
+        "enero_seco": 7.840040919237273,
         "baja": 9.352041166512011,
         "media": 9.815021250216509,
         "alta": 10.638961842620422,
@@ -446,6 +510,7 @@
       "final_p95_m": 11.658717295255334,
       "scenario_final_m": {
         "muy_baja": 8.7261903285652,
+        "enero_seco": 7.810040919237274,
         "baja": 9.322041166512012,
         "media": 9.78502125021651,
         "alta": 10.608961842620422,
@@ -461,6 +526,7 @@
       "final_p95_m": 13.148717295255333,
       "scenario_final_m": {
         "muy_baja": 10.2161903285652,
+        "enero_seco": 9.300040919237272,
         "baja": 10.81204116651201,
         "media": 11.275021250216508,
         "alta": 12.09896184262042,
@@ -476,12 +542,29 @@
       "final_p95_m": 12.098717295255334,
       "scenario_final_m": {
         "muy_baja": 9.1661903285652,
+        "enero_seco": 8.250040919237273,
         "baja": 9.762041166512011,
         "media": 10.225021250216509,
         "alta": 11.048961842620422,
         "muy_alta": 11.827054358714117,
         "idf_2a": 10.697122561560043,
         "idf_10a": 10.849324746543278
+      }
+    },
+    "concepcion_60d": {
+      "media_peak_m": 9.975642933521403,
+      "media_peak_date": "2027-02-17",
+      "final_p05_m": 7.315148894893525,
+      "final_p95_m": 11.618717295255333,
+      "scenario_final_m": {
+        "muy_baja": 8.6861903285652,
+        "enero_seco": 7.770040919237273,
+        "baja": 9.28204116651201,
+        "media": 9.745021250216508,
+        "alta": 10.568961842620421,
+        "muy_alta": 11.347054358714116,
+        "idf_2a": 10.217122561560043,
+        "idf_10a": 10.369324746543278
       }
     }
   }

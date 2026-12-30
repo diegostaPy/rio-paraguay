@@ -1,6 +1,6 @@
 {
   "issued": "2026-12-30",
-  "generated_at": "2026-12-30T07:38:31",
+  "generated_at": "2026-12-30T09:06:54",
   "model": "nlinear_asuncion_h14",
   "horizon_days": 60,
   "last_observed": {
@@ -15,6 +15,14 @@
       "day30_m": 8.603192557515733,
       "day45_m": 8.695023566321126,
       "day60_m": 8.677190436761968
+    },
+    "enero_seco": {
+      "peak_m": 9.320839119154023,
+      "peak_date": "2027-01-03",
+      "day14_m": 9.209926329447573,
+      "day30_m": 8.046063650881274,
+      "day45_m": 7.853814561702491,
+      "day60_m": 7.761041027434041
     },
     "baja": {
       "peak_m": 9.699244951248144,
@@ -88,6 +96,27 @@
           "chaco": 182.54,
           "oriental": 223.19,
           "asuncion": 239.41
+        }
+      },
+      "enero_seco": {
+        "definition": "enero seco: mitad de la lluvia diaria de muy_baja (0.5 × muy_baja) en todo el horizonte",
+        "total_60d_mm": {
+          "pantanal": 138.34,
+          "chaco": 135.29,
+          "oriental": 139.2,
+          "asuncion": 148.28
+        },
+        "days_1_14_mm": {
+          "pantanal": 28.37,
+          "chaco": 44.02,
+          "oriental": 27.6,
+          "asuncion": 28.58
+        },
+        "days_15_60_mm": {
+          "pantanal": 109.97,
+          "chaco": 91.27,
+          "oriental": 111.59,
+          "asuncion": 119.7
         }
       },
       "baja": {
@@ -219,6 +248,7 @@
     },
     "definitions": {
       "muy_baja": "lluvia muy baja: 1-14 = P10 (seco) × 0.70; días 15-60 = 0.65 × SEAS5",
+      "enero_seco": "enero seco: mitad de la lluvia diaria de muy_baja (0.5 × muy_baja) en todo el horizonte",
       "baja": "lluvia baja: 1-14 = P10 (seco); días 15-60 = 0.85 × SEAS5",
       "media": "lluvia media (pesimista base): 1-14 = determinístico; días 15-60 = 1.00 × SEAS5",
       "alta": "lluvia alta: 1-14 = P90 (húmedo); días 15-60 = 1.25 × SEAS5",
@@ -227,7 +257,7 @@
       "idf_10a": "media + tormenta de diseño IDF 10 años (3 días) inyectada en días 20-22"
     },
     "oni": {
-      "updated_at": "2026-12-30T07:37:51",
+      "updated_at": "2026-12-30T09:06:38",
       "latest_valid": {
         "year": 2026,
         "month": 10,
@@ -358,6 +388,7 @@
       "asuncion_2a": 101.64,
       "asuncion_10a": 144.25
     },
+    "enero_seco_note": "Escenario seco: mitad de la lluvia diaria de muy_baja (0.5 × muy_baja) en todo el horizonte.",
     "first_14_days_source": "Open-Meteo forecast/ensemble (ECMWF IFS 0.25)",
     "days_15_60_source": "Open-Meteo Seasonal API (ECMWF SEAS5) + multiplicadores de escenario"
   },

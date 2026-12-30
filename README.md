@@ -11,7 +11,7 @@ El proyecto se creó en el contexto de la emergencia climática y las necesidade
 - Sitio principal: [`index.html`](index.html), que integra el dashboard en una interfaz con navegación uniforme.
 - Dashboard interactivo: [`index.html`](index.html).
 - Reporte técnico: [`report.html`](report.html).
-- Cobertura: Asunción, Villeta, Alberdi y Pilar.
+- Cobertura: Asunción, Villeta, Alberdi, Pilar y Concepción.
 - Horizonte principal: pronóstico directo a 14 días y extrapolación experimental a 60 días.
 - Modelo final: NLinear de Darts con datos observados, pronósticos y escenarios hidrometeorológicos.
 - Visualizaciones: niveles observados, bandas predictivas P5-P95 y P25-P75, escenarios de lluvia y eventos de prueba.
@@ -19,9 +19,11 @@ El proyecto se creó en el contexto de la emergencia climática y las necesidade
 ## Modelo y datos
 
 - Modelo final: **NLinear de Darts** con variables observadas, pronósticos hidrometeorológicos y escenarios de lluvia.
-- Pronóstico directo de Asunción a **14 días**, modelo multi-salida para Asunción, Villeta, Alberdi y Pilar, y extrapolación experimental a **60 días** con bandas P5–P95 y P25–P75.
+- Pronóstico directo de Asunción a **14 días**, modelo multi-salida para Asunción, Villeta, Alberdi, Pilar y Concepción, y extrapolación experimental a **60 días** con bandas P5–P95 y P25–P75.
 - Entradas: niveles DMH/DINAC (incluida la estación **Rosario** aguas arriba), lluvia Open-Meteo Archive/Forecast/Ensemble/Seasonal, caudal GloFAS y contexto ENSO (ONI).
+- Escenarios de 60 días: `enero_seco` (mitad de la lluvia de `muy_baja`), `muy_baja`→`muy_alta` e IDF 2/10 años. La IDF se usa solo para tormentas de lluvia máxima; el escenario seco no la emplea.
 - Evaluación con ventanas de entrenamiento, validación y test fuera de muestra; comparación con persistencia y climatología. Los resultados detallados están en [report.html](report.html).
+- Los archivos `assets/data/pronostico_4estaciones_*` conservan su nombre histórico por compatibilidad, pero ahora incluyen también Concepción.
 
 ## Incertidumbre y uso responsable
 
@@ -42,6 +44,7 @@ El modelo es preliminar y experimental. Debe ser validado por los grupos técnic
 - [Observatorio GeoLab de la Agencia Espacial del Paraguay (AEP)](https://geolabaep.github.io/geolab-observatorio/): monitoreo con datos en tiempo real.
 - [riopy-asuncion](https://bpereirapy.github.io/riopy-asuncion): pronóstico del grupo FIUNA con el modelo físico GR4J, como referencia complementaria que puede reducir la dependencia de estimaciones inconsistentes de caudal y lluvia.
 - [Resumen de la reunión CECAM-CONACYT](https://www.instagram.com/p/DhgOiIZssTx/).
+
 
 ## Contexto interinstitucional
 
@@ -67,5 +70,5 @@ El trabajo busca fortalecer la articulación interdisciplinaria y la conformaci�
 
 ## Publicación y actualización
 
-El sitio se publica con GitHub Pages desde la rama main (raíz del repositorio). index.html integra el dashboard y 
-eport.html el reporte técnico. El contenido se regenera con el pipeline del proyecto: se actualizan pronósticos, figuras y el dashboard, y las imágenes nuevas o modificadas se copian a ssets/img.
+El sitio se publica con GitHub Pages desde la rama `main` (raíz del repositorio). `index.html` integra el dashboard y
+`report.html` el reporte técnico. El contenido se regenera con el pipeline del proyecto: se actualizan pronósticos, figuras y el dashboard, y las imágenes nuevas o modificadas se copian a `assets/img`.
