@@ -7,7 +7,7 @@ El proyecto se creó en el contexto de la emergencia climática y las necesidade
 ## Dashboard
 
 - Sitio principal: [`index.html`](index.html), que integra el dashboard en una interfaz con navegación uniforme.
-- Dashboard interactivo: [`dashboard.html`](dashboard.html).
+- Dashboard interactivo: [`index.html`](index.html).
 - Reporte técnico: [`report.html`](report.html).
 - Cobertura: Asunción, Villeta, Alberdi y Pilar.
 - Horizonte principal: pronóstico directo a 14 días y extrapolación experimental a 60 días.
