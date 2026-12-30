@@ -154,7 +154,7 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 <img src="assets/img/multioutput_scenarios_60d.png" alt="Multi-salida a 60 días">
 <p>Descargas: <a href="assets/data/pronostico_asuncion_14d.csv">Asunción 14 días CSV</a> · <a href="assets/data/pronostico_asuncion_60d_escenarios.csv">Asunción 60 días CSV</a> · <a href="assets/data/pronostico_4estaciones_7d.csv">multi 7 d CSV</a> · <a href="assets/data/pronostico_4estaciones_14d.csv">multi 14 d CSV</a> · <a href="assets/data/pronostico_4estaciones_60d.csv">multi 60 d CSV</a>.</p>
 
-<h2 id="papers">5. Papers base line</h2>
+<h2 id="papers">5. Papers base line colaboracion con la Facultad Politécnica Dr. Diego Pinto y Dr. Max Pasten</h2>
 <ol>
 <li><a href="https://ieeexplore.ieee.org/abstract/document/10409420" target="_blank" rel="noopener"><em>Comparative Analysis of Statistical and Recurrent Neural Network Models for Short-Term River Level Forecasting in the Paraguay River</em></a> — IEEE Xplore (referencia de modelos estadísticos y RNN para el río Paraguay).</li>
 <li><a href="https://ieeexplore.ieee.org/abstract/document/11420517" target="_blank" rel="noopener"><em>GRU-Based Prediction of Paraguay River Levels using Hydro-meteorological Co-variates and Periodic Retraining</em></a> — IEEE Xplore (referencia GRU con covariables hidrometeorológicas y reentrenamiento periódico; reporta NSE 0.9455 y RMSE 0.5084 m en 2013–2022 con horizonte de 28 días).</li>
@@ -172,16 +172,8 @@ footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
 </ul>
 <p class="small">Estos trabajos se centran en el arroyo urbano Mburicaó y escalas de minutos; nuestro modelo aborda el río Paraguay y escalas diarias. Son líneas complementarias y motivan la validación local con datos de FIUNA/UCA.</p>
 
-<h2 id="generado">7. Todo lo que se generó</h2>
-<ul>
-<li><strong>Reporte interactivo:</strong> <a href="index.html">Dashboard</a> (niveles observados, escenarios 14/60 días, multi-salida 7/14/60 y eventos test 2025/2026).</li>
-<li><strong>Pronósticos descargables:</strong> <a href="assets/data/pronostico_asuncion_14d.csv">Asunción 14 d</a>, <a href="assets/data/pronostico_asuncion_60d_escenarios.csv">Asunción 60 d</a>, <a href="assets/data/pronostico_4estaciones_7d.csv">multi 7 d</a>, <a href="assets/data/pronostico_4estaciones_14d.csv">multi 14 d</a>, <a href="assets/data/pronostico_4estaciones_60d.csv">multi 60 d</a>.</li>
-<li><strong>Figuras:</strong> pronóstico Asunción 14/60 días, evaluación por eventos 2015–2026, comparación con riopy-asuncion, test multi-salida, escenarios multi 7/14/60 e IDF regional.</li>
-<li><strong>Resultados de evaluación:</strong> métricas train/validation/test del NLinear mono-salida y del multi-salida, métricas por evento y comparación con persistencia/climatología.</li>
-<li><strong>Escenarios:</strong> muy baja, baja, media, alta, muy alta, IDF 2 años e IDF 10 años, con mm simulados y bandas P5–P95 crecientes con el horizonte.</li>
-</ul>
 
-<h2>8. Limitaciones</h2>
+<h2>7. Limitaciones</h2>
 <ul>
 <li>Modelo preliminar: requiere validación independiente, revisión hidrológica y validación oficial antes de uso operativo.</li>
 <li>El horizonte calibrado es 14 días; la extrapolación a 60 días es experimental y su error crece (~1.2 m de RMSE a 60 días).</li>
