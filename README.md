@@ -35,7 +35,7 @@ El modelo es preliminar y experimental. Requiere validación especializada antes
 
 - [Comparative Analysis of Statistical and Recurrent Neural Network Models for Short-Term River Level Forecasting in the Paraguay River](https://ieeexplore.ieee.org/abstract/document/10409420) — IEEE Xplore, modelos estadísticos y RNN para el río Paraguay.
 - [GRU-Based Prediction of Paraguay River Levels using Hydro-meteorological Co-variates and Periodic Retraining](https://ieeexplore.ieee.org/abstract/document/11420517) — IEEE Xplore, GRU con covariables y reentrenamiento periódico.
-- [Modelos de Aprendizaje Automático para Predicción de Nivel de Agua en Arroyos Urbanos Rápidos: Caso del Mburicaó, Asunción, Paraguay](https://doi.org/10.1109/CLEI67442.2025.11420547) — CLEI 2025, grupo FIUNA/UCA.
+- [Modelos de Aprendizaje Automático para Predicción de Nivel de Agua en Arroyos Urbanos Rápidos: Caso del Mburicaó, Asunción, Paraguay](https://doi.org/10.1109/CLEI67442.2025.11420547) — CLEI 2025, grupo FIUNA.
 
 ## Sitios de trabajo
 
@@ -68,7 +68,3 @@ Los participantes incluyeron a Antonieta Rojas de Arias, Christian Schaerer, And
 
 El trabajo busca fortalecer la articulación interdisciplinaria y la conformación de grupos de salud, economía, protección social e infraestructura. Las próximas acciones incluyen protocolos, identificación de capacidades, integración de información y comunicación territorial a la población.
 
-## Publicación y actualización
-
-El sitio se publica con GitHub Pages desde la rama `main` (raíz del repositorio). `index.html` integra el dashboard y
-`report.html` el reporte técnico. El contenido se regenera con el pipeline del proyecto: se actualizan pronósticos, figuras y el dashboard, y las imágenes nuevas o modificadas se copian a `assets/img`.
