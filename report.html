@@ -10,11 +10,16 @@
 *{box-sizing:border-box} html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65;font-size:16px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-header{background:linear-gradient(135deg,#0f2f4d,#1f4e79 55%,#2e75b6);color:#fff;padding:30px 0 22px}
-header h1{margin:0;font-size:31px;line-height:1.2}
-header p{margin:8px 0 0;opacity:.9}
-nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px}
-nav a{color:#dcecff;text-decoration:none;font-size:13px} nav a:hover{color:#fff;text-decoration:underline}
+.topbar{min-height:58px;background:linear-gradient(135deg,#0f2f4d,#1f4e79 60%,#2e75b6);color:#fff;display:flex;align-items:center;gap:14px;padding:8px 18px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:16px;white-space:nowrap;margin-right:6px}
+.nav{display:flex;flex-wrap:wrap;gap:6px}
+.nav a{color:#dcecff;text-decoration:none;font-size:13px;padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08)}
+.nav a:hover{background:rgba(255,255,255,.2);color:#fff}
+.nav a.active{background:#fff;color:#123552;font-weight:600;border-color:#fff}
+.status{margin-left:auto;font-size:12px;color:#dcecff;white-space:nowrap}
+.page-title{background:linear-gradient(135deg,#0f2f4d,#1f4e79 55%,#2e75b6);color:#fff;padding:30px 0 22px}
+.page-title h1{margin:0;font-size:31px;line-height:1.2}
+.page-title p{margin:8px 0 0;opacity:.9}
 .warn{background:var(--warn);border-left:6px solid var(--warnb);padding:12px 16px;margin:18px 0;border-radius:8px}
 .warn strong{color:#8a4b00}
 .content{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px 36px 42px;margin:22px auto;box-shadow:0 8px 30px rgba(24,33,43,.06)}
@@ -30,15 +35,27 @@ tr:nth-child(even) td{background:#fafcff}
 .btn{display:inline-block;background:var(--blue);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;margin:8px 8px 8px 0}
 .btn:hover{background:#173a5a} ul{margin-top:8px} .small{font-size:13px;color:var(--muted)}
 footer{color:var(--muted);font-size:12.5px;padding:0 0 28px;text-align:center}
-@media(max-width:760px){.content{padding:20px 17px 30px}.cards{grid-template-columns:1fr 1fr}header h1{font-size:25px}}
+@media(max-width:760px){.status{margin-left:0;white-space:normal}.content{padding:20px 17px 30px}.cards{grid-template-columns:1fr 1fr}.page-title h1{font-size:25px}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<h1>FloodCast Paraguay</h1>
+<div class="topbar">
+  <span class="brand">FloodCast Paraguay</span>
+  <nav class="nav">
+    <a href="index.html">Dashboard</a>
+    <a href="#modelo">Modelo</a>
+    <a href="#datos">Datos</a>
+    <a href="#resultados">Resultados</a>
+    <a href="#generado">Generado</a>
+    <a href="#papers">Papers</a>
+    <a href="#grupo">Grupo FIUNA/UCA</a>
+  </nav>
+  <span class="status">Último dato DMH: 2026-12-29</span>
+</div>
+<div class="page-title"><div class="wrap">
+<h1>FloodCast Paraguay · Reporte preliminar</h1>
 <p>Pronóstico preliminar del nivel del río Paraguay en Asunción y estaciones del tramo inferior · reporte de datos y modelo</p>
-<nav><a href="index.html">Dashboard</a><a href="#datos">Datos</a><a href="#modelo">Modelo</a><a href="#resultados">Resultados</a><a href="#escenarios">Escenarios</a><a href="#papers">Papers base</a><a href="#grupo">Grupo de hidrología</a><a href="#generado">Generado</a></nav>
-</div></header>
+</div></div>
 <main class="wrap">
 <div class="warn"><strong>Modelo preliminar de investigación.</strong> Debe ser validado por la DMH/DINAC y por el grupo de hidrología antes de cualquier uso operativo. No reemplaza avisos oficiales, no es una alerta de inundación y no estima mancha de inundación. Los escenarios de 60 días son hipótesis de lluvia, no un pronóstico probabilístico calificado.</div>
 <div class="warn" style="background:#eef6ff;border-left-color:#1f4e79"><strong>Estado de datos:</strong> Datos observados hasta el 2026-12-29. El registro del 2026-12-30 aún no está publicado por la DMH al momento de esta verificación (2026-12-30 06:52).</div>
